@@ -232,6 +232,87 @@ def contain_nearest(image: Image.Image, max_w: int, max_h: int) -> Image.Image:
     )
 
 
+def resolve_font_path(font_family: str, font_path: Path | None) -> Path:
+    if font_path is not None:
+        if not font_path.exists():
+            raise FileNotFoundError(f"font file not found: {font_path}")
+        return font_path
+
+    try:
+        result = subprocess.run(
+            ["fc-match", "-f", "%{file}", font_family],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        matched = Path(result.stdout.strip())
+        if matched.exists():
+            print(f"[font] {font_family} -> {matched}")
+            return matched
+    except (FileNotFoundError, subprocess.CalledProcessError):
+        pass
+
+    raise RuntimeError(
+        f"Font '{font_family}' could not be resolved. "
+        "Install it for fontconfig or pass --text-font /path/to/font.otf"
+    )
+
+
+def wrap_text_by_pixels(text: str, font: ImageFont.FreeTypeFont, max_width: int) -> str:
+    if not text:
+        return ""
+
+    # 日本語を含むため、空白単位ではなく文字単位で確実に折り返す。
+    lines: list[str] = []
+    current = ""
+
+    for ch in text:
+        if ch == "\n":
+            lines.append(current)
+            current = ""
+            continue
+
+        candidate = current + ch
+        left, top, right, bottom = font.getbbox(candidate)
+        if current and (right - left) > max_width:
+            lines.append(current)
+            current = ch
+        else:
+            current = candidate
+
+    if current or not lines:
+        lines.append(current)
+
+    return "\n".join(lines)
+
+
+def render_centered_text_canvas(
+    text: str,
+    canvas_w: int,
+    canvas_h: int,
+    font: ImageFont.FreeTypeFont,
+    max_width_ratio: float,
+    line_spacing: int,
+) -> Image.Image:
+    canvas = Image.new("RGB", (canvas_w, canvas_h), "black")
+    draw = ImageDraw.Draw(canvas)
+
+    max_width = max(1, int(canvas_w * max_width_ratio))
+    wrapped = wrap_text_by_pixels(text, font, max_width)
+
+    # anchor="mm" + align="center" で画面の幾何学的中央へ配置。
+    draw.multiline_text(
+        (canvas_w // 2, canvas_h // 2),
+        wrapped,
+        fill="white",
+        font=font,
+        anchor="mm",
+        align="center",
+        spacing=line_spacing,
+    )
+    return canvas
+
+
 def compose_canvas(
     matrix_img: Image.Image,
     canvas_w: int,
@@ -379,6 +460,31 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p.add_argument("--codec", default="libx264")
     p.add_argument("--crf", type=int, default=16)
     p.add_argument("--save-png-dir", type=Path, default=None)
+    p.add_argument(
+        "--text-output",
+        type=Path,
+        default=Path("generated_text_centered.mp4"),
+        help="生成中テキストだけを中央寄せで出力する別動画",
+    )
+    p.add_argument(
+        "--no-text-video",
+        action="store_true",
+        help="中央寄せテキスト動画を出力しない",
+    )
+    p.add_argument(
+        "--text-font-family",
+        default="A P-OTF 新ゴ Pr6N",
+        help="fontconfigで検索するフォント名",
+    )
+    p.add_argument(
+        "--text-font",
+        type=Path,
+        default=None,
+        help="フォントファイルを直接指定する場合のパス (.otf/.ttf)",
+    )
+    p.add_argument("--text-font-size", type=int, default=84)
+    p.add_argument("--text-max-width", type=float, default=0.82)
+    p.add_argument("--text-line-spacing", type=int, default=18)
     return p
 
 
@@ -422,6 +528,16 @@ def main() -> None:
     if args.save_png_dir:
         args.save_png_dir.mkdir(parents=True, exist_ok=True)
 
+    text_writer = None
+    text_font = None
+    if not args.no_text_video:
+        font_path = resolve_font_path(args.text_font_family, args.text_font)
+        text_font = ImageFont.truetype(str(font_path), args.text_font_size)
+        text_writer = FFmpegWriter(
+            args.text_output, args.canvas_width, args.canvas_height,
+            args.fps, args.codec, args.crf,
+        )
+
     print("phase 3/3: rendering video")
     writer = FFmpegWriter(
         args.output, args.canvas_width, args.canvas_height,
@@ -452,15 +568,30 @@ def main() -> None:
                 )
                 writer.write(canvas)
 
+                if text_writer is not None and text_font is not None:
+                    text_canvas = render_centered_text_canvas(
+                        text=text,
+                        canvas_w=args.canvas_width,
+                        canvas_h=args.canvas_height,
+                        font=text_font,
+                        max_width_ratio=args.text_max_width,
+                        line_spacing=args.text_line_spacing,
+                    )
+                    text_writer.write(text_canvas)
+
                 if args.save_png_dir and local_frame == 0:
                     canvas.save(args.save_png_dir / f"step_{step + 1:05d}.png")
     finally:
         writer.close()
+        if text_writer is not None:
+            text_writer.close()
 
     final_text = states[-1][1]
     print("\n=== generated text ===")
     print(final_text)
     print(f"\nsaved: {args.output}")
+    if not args.no_text_video:
+        print(f"saved text video: {args.text_output}")
 
 
 if __name__ == "__main__":

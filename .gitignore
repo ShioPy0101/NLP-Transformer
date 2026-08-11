@@ -1,2 +1,6 @@
 *.mp4
 .venv
+*.jpg
+*.png
+*.JPG
+*.mp4
