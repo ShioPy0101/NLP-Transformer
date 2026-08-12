@@ -1,0 +1,989 @@
+﻿frame,time_seconds,source_png,caption_en,segmentation_ok
+0,0.000000,DSCN8061_819d303f_f00000520_track00002.png,a person is walking down the stairs in a building.,0
+1,0.033333,DSCN8064_26b7127a_f00000520_track00001.png,a person is seen in the doorway of a building.,0
+2,0.066667,DSCN8064_26b7127a_f00000630_track00002.png,a person is walking down a stairs.,0
+3,0.100000,DSCN8075_7c95d88a_f00002510_track00009.png,a person is seen in the air as he walks down a hill.,0
+4,0.133333,DSCN8075_7c95d88a_f00002960_track00011.png,a person is walking down the stairs.,0
+5,0.166667,DSCN8076_59c5c6b8_f00000360_track00003.png,a person is seen on the train tracks.,0
+6,0.200000,DSCN8078_897e8999_f00001710_track00004.png,a person is standing on a roof with a ladder.,0
+7,0.233333,DSCN8078_897e8999_f00002010_track00006.png,a person is standing on a roof with a roofing machine.,0
+8,0.266667,DSCN8084_cfd1df79_f00000430_track00001.png,a person is seen in the middle of a street.,0
+9,0.300000,DSCN8091_e20342f2_f00001450_track00009.png,a person is standing on a metal pole.,0
+10,0.333333,DSCN8093_6d770b73_f00002440_track00004.png,a person is seen on the train tracks.,0
+11,0.366667,DSCN8093_6d770b73_f00002710_track00005.png,a person is seen in the window of a building.,0
+12,0.400000,DSCN8093_6d770b73_f00002950_track00006.png,a person is seen in the middle of a building.,0
+13,0.433333,DSCN8098_9b0f414a_f00000100_track00001.png,a person is seen in the middle of a street.,1
+14,0.466667,DSCN8098_9b0f414a_f00000150_track00002.png,a person is walking down the street in the rain.,0
+15,0.500000,DSCN8098_9b0f414a_f00000440_track00003.png,a person is standing in front of a building.,0
+16,0.533333,DSCN8098_9b0f414a_f00000900_track00004.png,a person is standing on a roof with a camera.,0
+17,0.566667,DSCN8098_9b0f414a_f00000940_track00005.png,a person is seen walking down the street in this video.,0
+18,0.600000,DSCN8098_9b0f414a_f00001510_track00006.png,a person is walking on a train track.,0
+19,0.633333,DSCN8098_9b0f414a_f00001860_track00008.png,a person is seen in the middle of a video.,0
+20,0.666667,DSCN8098_9b0f414a_f00001940_track00009.png,a person is standing in front of a building.,0
+21,0.700000,DSCN8101_b3575f19_f00002150_track00004.png,a person is seen in the air as they walk down a hill.,0
+22,0.733333,DSCN8101_b3575f19_f00002870_track00008.png,a person is seen in the air as he walks down a hill.,0
+23,0.766667,DSCN8101_b3575f19_f00002880_track00009.png,a person is seen in the air as he walks down a hill.,0
+24,0.800000,DSCN8101_b3575f19_f00003050_track00010.png,a person is seen in this video taken from a helicopter.,0
+25,0.833333,DSCN8101_b3575f19_f00003060_track00011.png,a person is seen in the air as he walks down a steep hill.,0
+26,0.866667,DSCN8102_38e0f356_f00000370_track00001.png,a person is seen in the air as they walk down a street.,0
+27,0.900000,DSCN8102_38e0f356_f00000630_track00003.png,a person is seen in the air as they walk down a steep.,0
+28,0.933333,DSCN8102_38e0f356_f00001230_track00005.png,a person is standing on a balcony in front of a building.,0
+29,0.966667,DSCN8102_38e0f356_f00001760_track00009.png,a person is walking on a sidewalk.,1
+30,1.000000,DSCN8102_38e0f356_f00001990_track00012.png,a person is standing on a sidewalk with a skateboard.,0
+31,1.033333,DSCN8102_38e0f356_f00002580_track00014.png,a person is seen in the middle of a street.,0
+32,1.066667,DSCN8114_4efdb1dd_f00004760_track00002.png,a person is seen on the roof of a building.,0
+33,1.100000,DSCN8138_7a74dc70_f00000000_track00001.png,a person is holding a blue ball.,1
+34,1.133333,DSCN8138_7a74dc70_f00000010_track00002.png,a person is holding a blue ball.,1
+35,1.166667,DSCN8138_7a74dc70_f00000260_track00005.png,a person is holding a ball in their hand.,1
+36,1.200000,DSCN8138_7a74dc70_f00000310_track00003.png,a person is sitting on a plane.,1
+37,1.233333,DSCN8139_9754c3a2_f00000030_track00002.png,a person is holding a blue ball.,1
+38,1.266667,DSCN8141_7bf1fdac_f00000050_track00001.png,a person is sitting on a plane.,1
+39,1.300000,DSCN8141_7bf1fdac_f00000310_track00003.png,a person is holding a ball in their hand.,1
+40,1.333333,DSCN8144_2314d1d5_f00001130_track00004.png,a person is seen in the middle of a street in the city.,0
+41,1.366667,DSCN8144_2314d1d5_f00001720_track00007.png,a person is seen in the air as he walks down a street.,0
+42,1.400000,DSCN8149_c9f9ecab_f00000040_track00001.png,a person is walking down the stairs.,1
+43,1.433333,DSCN8153_e5aea580_f00000170_track00002.png,a person is standing on a platform with a machine.,0
+44,1.466667,DSCN8154_b9c2e370_f00000000_track00001.png,a person is holding a ball in their hand.,1
+45,1.500000,DSCN8154_b9c2e370_f00000150_track00002.png,a person in a blue shirt is holding a ball.,1
+46,1.533333,DSCN8160_425140ff_f00000020_track00002.png,a person is holding a ball in their hand.,1
+47,1.566667,DSCN8160_425140ff_f00000130_track00001.png,a person is holding a ball in their hand.,1
+48,1.600000,DSCN8162_390ea0c3_f00000630_track00001.png,a person is seen in the middle of a building.,0
+49,1.633333,DSCN8162_390ea0c3_f00000650_track00002.png,a person is seen on the roof of a building in the middle of the city.,0
+50,1.666667,DSCN8162_390ea0c3_f00000940_track00003.png,a person is seen in the window of a building.,0
+51,1.700000,DSCN8163_fc613651_f00000180_track00001.png,a person is standing on a train track.,0
+52,1.733333,DSCN8164_e4dc5ab1_f00000100_track00001.png,a person in a blue suit is holding a gun.,1
+53,1.766667,DSCN8164_e4dc5ab1_f00000230_track00003.png,a person is walking down the sidewalk with a bag.,1
+54,1.800000,DSCN8174_c4b8b673_f00000030_track00001.png,a person in a yellow jacket is walking down a street.,1
+55,1.833333,DSCN8174_c4b8b673_f00000050_track00002.png,a person is seen walking down the stairs.,1
+56,1.866667,DSCN8174_c4b8b673_f00000250_track00003.png,a person is walking down the street with a bike.,1
+57,1.900000,DSCN8174_c4b8b673_f00000280_track00004.png,a person is walking down the street with a suitcase.,1
+58,1.933333,DSCN8215_9300a4c5_f00000090_track00003.png,a person is standing on the sidewalk with a bag.,1
+59,1.966667,DSCN8215_9300a4c5_f00000210_track00005.png,a person is dancing in the street.,1
+60,2.000000,DSCN8215_9300a4c5_f00000210_track00006.png,a person is seen in a video of a person being assaulted by a person.,1
+61,2.033333,DSCN8216_eee6a213_f00000080_track00005.png,a person standing on a sidewalk with a cell.,1
+62,2.066667,DSCN8216_eee6a213_f00000090_track00001.png,a person is standing on the sidewalk with a backpack.,1
+63,2.100000,DSCN8216_eee6a213_f00000240_track00009.png,a person is standing in front of a window.,1
+64,2.133333,DSCN8221_76e3ee99_f00000000_track00003.png,a person is seen in this video.,1
+65,2.166667,DSCN8221_76e3ee99_f00000130_track00004.png,a person is sitting on a bench and talking on a cell.,1
+66,2.200000,DSCN8221_76e3ee99_f00000320_track00007.png,a person is seen in this video of a person being caught by a person.,1
+67,2.233333,DSCN8221_76e3ee99_f00000350_track00008.png,a person is standing in a room with a dog.,1
+68,2.266667,DSCN8221_76e3ee99_f00000420_track00006.png,a person is walking down the sidewalk with a bag.,1
+69,2.300000,DSCN8232_9123088d_f00000000_track00001.png,a person is standing in front of a train.,1
+70,2.333333,DSCN8232_9123088d_f00000000_track00002.png,a person is walking down the stairs.,1
+71,2.366667,DSCN8232_9123088d_f00000000_track00003.png,a person is being a horse in the middle of the street.,1
+72,2.400000,DSCN8232_9123088d_f00000000_track00004.png,"a person is seen in the video, and the person is seen in the video.",1
+73,2.433333,DSCN8232_9123088d_f00000080_track00005.png,a person is standing on a subway platform.,1
+74,2.466667,DSCN8232_9123088d_f00000170_track00006.png,a person is seen on the subway platform.,1
+75,2.500000,DSCN8241_99017fa1_f00000010_track00001.png,a person in a black coat is seen through a glass door.,1
+76,2.533333,DSCN8241_99017fa1_f00000080_track00002.png,a person is seen walking down the street.,1
+77,2.566667,DSCN8241_99017fa1_f00000170_track00004.png,a person is seen in the video.,0
+78,2.600000,DSCN8241_99017fa1_f00000170_track00005.png,a person is seen in the video.,0
+79,2.633333,DSCN8241_99017fa1_f00000240_track00003.png,a person is seen in a video of a person being raped.,0
+80,2.666667,DSCN8241_99017fa1_f00000950_track00009.png,a person is standing in front of a window.,1
+81,2.700000,DSCN8241_99017fa1_f00000950_track00010.png,a person is standing in front of a train.,0
+82,2.733333,DSCN8241_99017fa1_f00001200_track00011.png,a person is seen in the mirror while he is trying to get into the train.,0
+83,2.766667,DSCN8247_a06e9142_f00000110_track00003.png,a person is walking down the street with an umbrella.,1
+84,2.800000,DSCN8247_a06e9142_f00000110_track00005.png,a person walking down the street with an umbrella.,1
+85,2.833333,DSCN8247_a06e9142_f00000550_track00009.png,a person is seen in this video.,1
+86,2.866667,DSCN8247_a06e9142_f00000610_track00013.png,a person is walking down the street with a camera.,1
+87,2.900000,DSCN8247_a06e9142_f00000760_track00016.png,a person is walking down the street with an umbrella.,1
+88,2.933333,DSCN8266_60ae46fe_f00000000_track00001.png,a person standing on a sidewalk with a backpack.,1
+89,2.966667,DSCN8266_60ae46fe_f00000000_track00002.png,a person walking down the sidewalk with a backpack.,1
+90,3.000000,DSCN8267_24430a7c_f00000000_track00001.png,a person is walking down the street with a backpack.,1
+91,3.033333,DSCN8267_24430a7c_f00000020_track00002.png,a person is walking down the sidewalk with a backpack.,1
+92,3.066667,DSCN8276_6da4d227_f00000000_track00002.png,a person is standing on the sidewalk and holding a bag.,1
+93,3.100000,DSCN8276_6da4d227_f00000230_track00004.png,a person is standing in front of a house.,1
+94,3.133333,DSCN8276_6da4d227_f00000740_track00005.png,a person is standing in a subway station.,1
+95,3.166667,DSCN8276_6da4d227_f00000740_track00006.png,a person is standing in a room with a red shirt.,1
+96,3.200000,DSCN8276_6da4d227_f00000810_track00007.png,"a person is seen in the video, and is being filmed by a person.",1
+97,3.233333,DSCN8276_6da4d227_f00000930_track00009.png,a person is standing in a subway station.,1
+98,3.266667,DSCN8277_e5da9b35_f00000130_track00002.png,a person is standing on a ladder in the middle of a building.,0
+99,3.300000,DSCN8277_e5da9b35_f00000180_track00003.png,a person is walking down the street with a bag.,1
+100,3.333333,DSCN8277_e5da9b35_f00000290_track00004.png,a person is seen in a video of a person walking down the street.,1
+101,3.366667,DSCN8277_e5da9b35_f00000330_track00005.png,a person is seen in the window of a train.,1
+102,3.400000,DSCN8279_dedf436b_f00000170_track00001.png,a person is standing in front of a door.,0
+103,3.433333,DSCN8279_dedf436b_f00000170_track00002.png,a person is seen in a video posted by the police.,0
+104,3.466667,DSCN8308_4feb3d41_f00000340_track00001.png,a person is seen walking down the stairs.,1
+105,3.500000,DSCN8308_4feb3d41_f00000390_track00002.png,a person is seen in the middle of the airport.,1
+106,3.533333,DSCN8308_4feb3d41_f00000680_track00003.png,a person is seen in the middle of a subway station.,1
+107,3.566667,DSCN8308_4feb3d41_f00000890_track00004.png,"a person is seen in the video, as he walks down the street.",1
+108,3.600000,DSCN8308_4feb3d41_f00001040_track00005.png,"a person is seen in the video, and it looks like he is walking down the stairs.",1
+109,3.633333,DSCN8308_4feb3d41_f00001210_track00006.png,a person is seen in the doorway of a house.,1
+110,3.666667,DSCN8308_4feb3d41_f00001240_track00007.png,"a person is seen in the video, as he walks through the door.",1
+111,3.700000,DSCN8318_842094ca_f00000040_track00001.png,a person is walking down the street in a city.,0
+112,3.733333,DSCN8318_842094ca_f00002680_track00003.png,a person is seen walking down the street.,1
+113,3.766667,DSCN8318_842094ca_f00002710_track00004.png,a person is standing on a sidewalk with a sign.,0
+114,3.800000,DSCN8318_842094ca_f00002790_track00005.png,a person wearing a mask is seen walking down the street.,1
+115,3.833333,DSCN8318_842094ca_f00002880_track00006.png,a person is standing in front of a building.,1
+116,3.866667,DSCN8318_842094ca_f00002890_track00007.png,a person is walking down the street with a backpack.,1
+117,3.900000,DSCN8321_d8fc99e6_f00000000_track00001.png,a person is walking down the sidewalk with a backpack.,1
+118,3.933333,DSCN8321_d8fc99e6_f00000000_track00002.png,a person is seen in the window of a building.,0
+119,3.966667,DSCN8321_d8fc99e6_f00000020_track00004.png,a person is standing in front of a refrigerator.,1
+120,4.000000,DSCN8321_d8fc99e6_f00000060_track00003.png,a person is seen walking down the stairs.,1
+121,4.033333,DSCN8321_d8fc99e6_f00000130_track00005.png,a person is standing in a room with a chair.,1
+122,4.066667,DSCN8321_d8fc99e6_f00000210_track00006.png,a person in a white shirt and black pants is standing in a room.,0
+123,4.100000,DSCN8335_1956107f_f00000030_track00001.png,a person is standing in a hallway with a dog.,1
+124,4.133333,DSCN8335_1956107f_f00000520_track00002.png,a person is seen on the subway platform as he is seen in this image.,0
+125,4.166667,DSCN8335_1956107f_f00000590_track00003.png,a person is seen in the video of a person being caught by a police officer.,1
+126,4.200000,DSCN8335_1956107f_f00000700_track00004.png,a person is standing on a platform and talking on the phone.,1
+127,4.233333,DSCN8335_1956107f_f00000790_track00006.png,a person is seen in the video of a person being caught by a person.,0
+128,4.266667,DSCN8335_1956107f_f00000890_track00007.png,a person is seen in the middle of a video.,0
+129,4.300000,DSCN8336_ebebad0b_f00000160_track00002.png,a person is walking down the subway platform.,1
+130,4.333333,DSCN8336_ebebad0b_f00000200_track00003.png,a person is seen walking down the street in a white coat.,1
+131,4.366667,DSCN8336_ebebad0b_f00000200_track00004.png,a person is seen walking on the platform.,1
+132,4.400000,DSCN8336_ebebad0b_f00000240_track00005.png,a person in a white shirt and black pants is standing in a room.,1
+133,4.433333,DSCN8336_ebebad0b_f00000290_track00006.png,a person in a white shirt and black pants is walking down the subway platform.,1
+134,4.466667,DSCN8336_ebebad0b_f00000830_track00008.png,a person is walking down the stairs.,1
+135,4.500000,DSCN8336_ebebad0b_f00000890_track00010.png,a person is dancing in a room.,1
+136,4.533333,DSCN8343_15122477_f00000010_track00001.png,a person is seen in this video.,0
+137,4.566667,DSCN8343_15122477_f00000280_track00002.png,a person is seen in this surveillance video.,1
+138,4.600000,DSCN8343_15122477_f00000460_track00003.png,a person is seen in the mirror while he is seen.,0
+139,4.633333,DSCN8343_15122477_f00000650_track00004.png,a person is seen in the mirror while he is seen.,0
+140,4.666667,DSCN8344_0e8cd4b1_f00000000_track00001.png,"a person is seen in the video, while he is seen walking through the subway.",1
+141,4.700000,DSCN8344_0e8cd4b1_f00000030_track00002.png,a person is seen in the mirror while he is trying to get into the train.,1
+142,4.733333,DSCN8344_0e8cd4b1_f00000040_track00003.png,a person is standing in front of a yellow wall.,1
+143,4.766667,DSCN8344_0e8cd4b1_f00000090_track00004.png,a person is seen walking down the hallway.,1
+144,4.800000,DSCN8344_0e8cd4b1_f00000110_track00006.png,a person is walking down the stairs in a subway station.,1
+145,4.833333,DSCN8344_0e8cd4b1_f00000260_track00008.png,a person is riding on a train.,1
+146,4.866667,DSCN8344_0e8cd4b1_f00000280_track00009.png,a person is standing in front of a mirror.,1
+147,4.900000,DSCN8344_0e8cd4b1_f00000300_track00007.png,a person is standing in the middle of a subway station.,0
+148,4.933333,DSCN8344_0e8cd4b1_f00000480_track00010.png,a person is standing on a subway platform.,1
+149,4.966667,DSCN8350_1925484b_f00000150_track00001.png,a person holding a black and white flag.,0
+150,5.000000,DSCN8370_05a073fd_f00000110_track00002.png,a person is walking down the stairs in a subway station.,1
+151,5.033333,DSCN8370_05a073fd_f00000130_track00006.png,a person is walking down the subway platform.,1
+152,5.066667,DSCN8370_05a073fd_f00000230_track00004.png,a person in a mask is seen in this video.,1
+153,5.100000,DSCN8370_05a073fd_f00000280_track00005.png,a person is standing in a crowd with a cell.,1
+154,5.133333,DSCN8370_05a073fd_f00000360_track00008.png,a person in a black shirt is seen on the subway.,1
+155,5.166667,DSCN8370_05a073fd_f00000450_track00010.png,a person is seen dancing in the hallway.,1
+156,5.200000,DSCN8370_05a073fd_f00000610_track00011.png,a person is standing in a crowd with their cell.,1
+157,5.233333,DSCN8370_05a073fd_f00000670_track00012.png,a person is standing on a subway platform.,1
+158,5.266667,DSCN8370_05a073fd_f00000710_track00013.png,a person is standing in a train.,1
+159,5.300000,DSCN8370_05a073fd_f00000770_track00014.png,a person in a white shirt and black skirt is standing in front of a door.,1
+160,5.333333,DSCN8373_cc8a3161_f00000000_track00001.png,a person is standing in a room with a red light.,1
+161,5.366667,DSCN8374_9062341b_f00000130_track00003.png,a person is seen in the video.,1
+162,5.400000,DSCN8374_9062341b_f00000320_track00007.png,a person is walking down a street with a bag.,0
+163,5.433333,DSCN8374_9062341b_f00000380_track00006.png,a person is seen in the middle of a subway train.,1
+164,5.466667,DSCN8378_b8aeddde_f00000000_track00003.png,a person is seen in this video of a person being caught by a person.,1
+165,5.500000,DSCN8378_b8aeddde_f00000010_track00001.png,a person is dancing in a gym.,1
+166,5.533333,DSCN8378_b8aeddde_f00000100_track00004.png,a person is seen in the window of a train.,1
+167,5.566667,DSCN8378_b8aeddde_f00000140_track00005.png,a person is standing in front of a train.,1
+168,5.600000,DSCN8378_b8aeddde_f00000210_track00006.png,a person is walking down the stairs.,1
+169,5.633333,DSCN8378_b8aeddde_f00000470_track00011.png,a person is seen on the subway platform.,0
+170,5.666667,DSCN8378_b8aeddde_f00000530_track00012.png,a person is seen in the video as they walk down the subway.,1
+171,5.700000,DSCN8378_b8aeddde_f00000780_track00010.png,a person is standing in a subway station.,1
+172,5.733333,DSCN8380_ee26b915_f00000150_track00001.png,a person is seen in the middle of a mall.,1
+173,5.766667,DSCN8380_ee26b915_f00000320_track00004.png,a person is seen walking down the stairs.,1
+174,5.800000,DSCN8383_cdc50561_f00000390_track00005.png,a person is seen on the subway train.,1
+175,5.833333,DSCN8383_cdc50561_f00000450_track00007.png,a person is seen in the middle of a subway train.,0
+176,5.866667,DSCN8383_cdc50561_f00000670_track00011.png,a person is seen in the middle of a subway train.,0
+177,5.900000,DSCN8384_dca57188_f00000020_track00001.png,a person is standing in the middle of a subway station.,1
+178,5.933333,DSCN8384_dca57188_f00000050_track00002.png,a person is standing on the platform and holding a cell.,1
+179,5.966667,DSCN8384_dca57188_f00000170_track00003.png,a person is standing in front of a machine.,0
+180,6.000000,DSCN8384_dca57188_f00000320_track00004.png,a person is seen on the subway train.,0
+181,6.033333,DSCN8384_dca57188_f00000320_track00005.png,a person is standing on a train platform.,1
+182,6.066667,DSCN8384_dca57188_f00000330_track00007.png,a person is seen in the middle of a subway station.,1
+183,6.100000,DSCN8389_d25f3afc_f00000000_track00001.png,a person in a blue vest is seen on the subway platform.,1
+184,6.133333,DSCN8389_d25f3afc_f00000000_track00003.png,a person is standing in a room with a person.,1
+185,6.166667,DSCN8389_d25f3afc_f00000140_track00004.png,a person is seen in the middle of a mall.,1
+186,6.200000,DSCN8389_d25f3afc_f00000140_track00005.png,a person is seen in the middle school hallway.,1
+187,6.233333,DSCN8389_d25f3afc_f00000250_track00009.png,a person is walking down the aisle of a subway station.,1
+188,6.266667,DSCN8413_881ba539_f00000130_track00001.png,a person is walking down the train platform.,1
+189,6.300000,DSCN8423_62253917_f00000000_track00001.png,a person is walking on the platform with a bag.,1
+190,6.333333,DSCN8423_62253917_f00000000_track00002.png,a person is standing on a train platform.,1
+191,6.366667,DSCN8423_62253917_f00000000_track00003.png,a person is sitting on a chair and holding a dog.,1
+192,6.400000,DSCN8423_62253917_f00000000_track00004.png,a person is standing on a platform with a suitcase.,1
+193,6.433333,DSCN8423_62253917_f00000060_track00005.png,a person is walking on the platform with a bag.,1
+194,6.466667,DSCN8423_62253917_f00000150_track00006.png,a person is sitting on a chair and holding a cell.,1
+195,6.500000,DSCN8423_62253917_f00000280_track00008.png,a person is standing on the subway platform.,1
+196,6.533333,DSCN8423_62253917_f00000340_track00007.png,a person is walking on the subway platform.,1
+197,6.566667,DSCN8426_ec5a2825_f00000000_track00001.png,a person is seen on the subway train.,1
+198,6.600000,DSCN8426_ec5a2825_f00000060_track00002.png,a person is seen in the middle of a subway station.,1
+199,6.633333,DSCN8426_ec5a2825_f00000070_track00003.png,a person is seen in the middle of a subway station.,1
+200,6.666667,DSCN8426_ec5a2825_f00000080_track00004.png,a person is seen in this video.,1
+201,6.700000,DSCN8428_e5d698cb_f00000090_track00002.png,"a person is seen in the video, while a police officer is seen.",1
+202,6.733333,DSCN8428_e5d698cb_f00000090_track00003.png,a person is standing in a room with a white wall.,1
+203,6.766667,DSCN8431_25969c36_f00001690_track00007.png,a person in a white shirt and black pants.,1
+204,6.800000,DSCN8431_25969c36_f00001690_track00009.png,a person in a white shirt and black pants.,1
+205,6.833333,DSCN8432_223780d1_f00000030_track00001.png,a person is sitting on the floor in a subway station.,1
+206,6.866667,DSCN8432_223780d1_f00000170_track00005.png,a person is sitting on a chair in the subway.,1
+207,6.900000,DSCN8432_223780d1_f00000280_track00006.png,a person is being fucked by a person.,1
+208,6.933333,DSCN8432_223780d1_f00000310_track00008.png,a person is standing in front of a baby.,1
+209,6.966667,DSCN8433_ba3a0e6c_f00000660_track00006.png,a person is walking down the train platform.,1
+210,7.000000,DSCN8436_8b407de0_f00000300_track00003.png,a person is seen on the subway train.,1
+211,7.033333,DSCN8436_8b407de0_f00000630_track00007.png,a person is standing on a platform with a cell.,1
+212,7.066667,DSCN8443_34376f59_f00000000_track00001.png,a person is standing in the street and holding a cell.,1
+213,7.100000,DSCN8443_34376f59_f00000030_track00002.png,a person is seen in this video.,1
+214,7.133333,DSCN8443_34376f59_f00000080_track00003.png,a person is seen in a video taken from a video.,1
+215,7.166667,DSCN8461_992731c2_f00000170_track00001.png,a person is seen in the mirror of a bus.,0
+216,7.200000,DSCN8461_992731c2_f00000550_track00002.png,a person is standing in front of a machine.,0
+217,7.233333,DSCN8461_992731c2_f00001220_track00003.png,a person is seen on the subway platform.,0
+218,7.266667,DSCN8464_1d23fc5d_f00000000_track00003.png,a person is walking down the train platform.,1
+219,7.300000,DSCN8464_1d23fc5d_f00000000_track00004.png,a person is seen walking down the street.,1
+220,7.333333,DSCN8464_1d23fc5d_f00000080_track00001.png,a person in a white shirt and black pants is walking down the street.,1
+221,7.366667,DSCN8464_1d23fc5d_f00000110_track00005.png,a person walking down a street with a backpack.,1
+222,7.400000,DSCN8464_1d23fc5d_f00000320_track00006.png,a person is seen in the mirror while he is seen.,0
+223,7.433333,DSCN8465_05d5a1e2_f00000550_track00005.png,a person is seen on the subway platform.,0
+224,7.466667,DSCN8468_30b70e30_f00000000_track00001.png,a person is seen in the middle of a subway station.,1
+225,7.500000,DSCN8468_30b70e30_f00000020_track00002.png,a person is standing in a hallway with a cell.,1
+226,7.533333,DSCN8470_c4f322f1_f00000000_track00001.png,a person is seen in the mirror of a train.,0
+227,7.566667,DSCN8479_eca39422_f00000000_track00001.png,a person is walking on the subway platform.,1
+228,7.600000,DSCN8481_68c37d52_f00000010_track00001.png,a person is standing in front of a mirror.,1
+229,7.633333,DSCN8481_68c37d52_f00000040_track00002.png,a person is walking down the street in a white shirt.,1
+230,7.666667,DSCN8481_68c37d52_f00000300_track00003.png,"a person is seen in the video, and is seen in the image.",1
+231,7.700000,DSCN8481_68c37d52_f00000360_track00007.png,a person is walking down the street with a cell.,1
+232,7.733333,DSCN8481_68c37d52_f00000410_track00006.png,a person is seen in this video.,1
+233,7.766667,DSCN8481_68c37d52_f00000530_track00008.png,a person is seen walking down the street.,1
+234,7.800000,DSCN8481_68c37d52_f00000610_track00009.png,a person is seen in the video of a person being taken from a train.,1
+235,7.833333,DSCN8481_68c37d52_f00000620_track00010.png,a person is seen in this video.,1
+236,7.866667,DSCN8481_68c37d52_f00000700_track00011.png,a person is seen walking down the subway.,1
+237,7.900000,DSCN8481_68c37d52_f00000950_track00013.png,a person is seen in this video.,1
+238,7.933333,DSCN8486_f0210161_f00000070_track00001.png,a person standing next to a large clock.,0
+239,7.966667,DSCN8495_3b6db44b_f00000160_track00001.png,a person is seen in a video.,1
+240,8.000000,DSCN8501_1a370bd5_f00000430_track00001.png,a person is standing in front of a tv screen.,0
+241,8.033333,DSCN8515_45ee73df_f00000100_track00001.png,a person is standing in a room with a dog.,0
+242,8.066667,DSCN8519_4a456837_f00000030_track00001.png,a person is dancing in the street.,1
+243,8.100000,DSCN8519_4a456837_f00000070_track00003.png,a person is walking down the street with a backpack.,1
+244,8.133333,DSCN8519_4a456837_f00000350_track00006.png,a person is seen dancing on the street.,1
+245,8.166667,DSCN8519_4a456837_f00000580_track00008.png,a person is standing on the sidewalk and holding a bag.,1
+246,8.200000,DSCN8521_b190921e_f00000830_track00003.png,a person is standing in a room with a door open.,0
+247,8.233333,DSCN8530_3b42b147_f00000230_track00001.png,a person is sitting on a chair and playing guitar.,1
+248,8.266667,DSCN8533_2d161ff5_f00000000_track00002.png,a person is dancing in the store.,1
+249,8.300000,DSCN8533_2d161ff5_f00000000_track00003.png,a person in a mask is seen walking through a store.,1
+250,8.333333,DSCN8533_2d161ff5_f00000010_track00004.png,a person in a mask is seen walking down the subway.,1
+251,8.366667,DSCN8533_2d161ff5_f00000030_track00001.png,a person is walking in the subway.,1
+252,8.400000,DSCN8533_2d161ff5_f00000040_track00005.png,a person is walking down the street with a bag.,1
+253,8.433333,DSCN8535_b4feae64_f00000320_track00003.png,a person is walking down the hallway.,1
+254,8.466667,DSCN8537_1756c3a2_f00000010_track00001.png,a person is sitting on a train and holding a cell.,1
+255,8.500000,DSCN8537_1756c3a2_f00000070_track00002.png,a person is sitting on a train and looking at something.,1
+256,8.533333,DSCN8537_1756c3a2_f00000100_track00004.png,a person is sitting on a couch and talking to another person.,1
+257,8.566667,DSCN8537_1756c3a2_f00000120_track00005.png,a person is standing in the door of a train.,0
+258,8.600000,DSCN8537_1756c3a2_f00000190_track00006.png,a person is sitting on a couch and holding a cell.,1
+259,8.633333,DSCN8539_7a76f93d_f00000000_track00001.png,a person sitting on a subway train with a cell.,1
+260,8.666667,DSCN8539_7a76f93d_f00000080_track00002.png,a person is standing in a room with a mirror.,1
+261,8.700000,DSCN8546_02c34234_f00000800_track00008.png,a person in a white shirt and black pants is walking down the hallway.,1
+262,8.733333,DSCN8548_c2c31a2f_f00000350_track00002.png,a person in a white shirt and black pants is standing on a yellow wall.,1
+263,8.766667,DSCN8548_c2c31a2f_f00000400_track00003.png,a person in a suit is standing in a room.,1
+264,8.800000,DSCN8549_6c3482fc_f00000000_track00002.png,a person is standing on the sidewalk and holding a bag.,1
+265,8.833333,DSCN8549_6c3482fc_f00000090_track00001.png,a person is standing on a sidewalk with a backpack.,1
+266,8.866667,DSCN8549_6c3482fc_f00000180_track00003.png,a person is walking down the street with a backpack.,1
+267,8.900000,DSCN8549_6c3482fc_f00000340_track00004.png,a person is standing on the sidewalk and holding a bag.,1
+268,8.933333,DSCN8549_6c3482fc_f00000490_track00005.png,a person is standing in the middle of a subway station.,1
+269,8.966667,DSCN8549_6c3482fc_f00000500_track00006.png,a person is standing in the middle of a mall.,1
+270,9.000000,DSCN8561_29c96911_f00000510_track00002.png,a person is seen in the mirror while he is seen.,0
+271,9.033333,DSCN8561_29c96911_f00000680_track00004.png,a person is standing in a glass tube.,1
+272,9.066667,DSCN8561_29c96911_f00001160_track00009.png,a person is dancing in a room.,0
+273,9.100000,DSCN8561_29c96911_f00001310_track00012.png,a person in a white shirt is seen through a window.,1
+274,9.133333,DSCN8564_78599046_f00000750_track00001.png,a person is seen in the dark room.,1
+275,9.166667,DSCN8565_6ac3850a_f00000430_track00005.png,a person is seen on the subway train.,1
+276,9.200000,DSCN8565_6ac3850a_f00000700_track00007.png,a person is seen in this video.,1
+277,9.233333,DSCN8571_ef0b695f_f00000440_track00001.png,a person is seen through a window in a house.,0
+278,9.266667,DSCN8573_fe409b37_f00000820_track00001.png,a person in a mask is seen in this video.,1
+279,9.300000,DSCN8573_fe409b37_f00000820_track00002.png,a person is seen in a video screen.,1
+280,9.333333,DSCN8573_fe409b37_f00000930_track00003.png,a person is standing in a room with a shower.,0
+281,9.366667,DSCN8580_da2324f9_f00000940_track00002.png,a person is standing in front of a window.,1
+282,9.400000,DSCN8582_22dcd81e_f00000270_track00003.png,a person is seen in this video.,1
+283,9.433333,DSCN8592_d302713a_f00000000_track00002.png,a person in a military uniform is seen on the street.,1
+284,9.466667,DSCN8592_d302713a_f00000030_track00001.png,a person is standing in the middle of a crowd.,1
+285,9.500000,DSCN8593_9db40837_f00000000_track00002.png,a person in a mask is seen walking through the subway.,1
+286,9.533333,DSCN8593_9db40837_f00000000_track00003.png,a person is walking down the sidewalk with a bag.,1
+287,9.566667,DSCN8593_9db40837_f00000010_track00004.png,a person is walking down the sidewalk with a bag.,1
+288,9.600000,DSCN8597_376c8227_f00000460_track00003.png,a person is standing in a train.,1
+289,9.633333,DSCN8597_376c8227_f00000690_track00007.png,a person is seen in the middle of the subway.,1
+290,9.666667,DSCN8597_376c8227_f00000760_track00008.png,a person is standing in front of a poster.,1
+291,9.700000,DSCN8597_376c8227_f00000850_track00012.png,a person is standing in front of a sign.,0
+292,9.733333,DSCN8597_376c8227_f00000890_track00010.png,a person is seen in the video of a person being caught by a person.,1
+293,9.766667,DSCN8602_ebdab343_f00000030_track00002.png,a person sitting on a train with a cell.,1
+294,9.800000,DSCN8603_c4d53b9f_f00000800_track00006.png,a person is walking down the stairs with a bag.,1
+295,9.833333,DSCN8612_810398df_f00000320_track00003.png,a person is seen in the middle of a subway station.,1
+296,9.866667,DSCN8614_103eb081_f00000020_track00003.png,a person is being caught by a person who is trying to get out of the door.,0
+297,9.900000,DSCN8614_103eb081_f00000050_track00004.png,a person is seen in the middle of a subway station.,0
+298,9.933333,DSCN8614_103eb081_f00000380_track00007.png,a person is seen in the kitchen while he is trying to get out of the oven.,0
+299,9.966667,DSCN8616_b51b214f_f00000250_track00004.png,a person is seen in a video of a person being assaulted by a person.,1
+300,10.000000,DSCN8616_b51b214f_f00000280_track00003.png,a person is standing in a mirror.,1
+301,10.033333,DSCN8619_4440d55f_f00000120_track00001.png,a person is seen in this video.,1
+302,10.066667,DSCN8619_4440d55f_f00000460_track00003.png,a person is standing on a sidewalk with a green shirt.,1
+303,10.100000,DSCN8619_4440d55f_f00002340_track00006.png,a person is standing in front of a black pole.,0
+304,10.133333,DSCN8625_10e4594e_f00000000_track00002.png,a person is standing in front of a person.,1
+305,10.166667,DSCN8625_10e4594e_f00000000_track00003.png,a person is hugging another person on the subway platform.,1
+306,10.200000,DSCN8625_10e4594e_f00000020_track00001.png,a person is standing in a room with a backpack.,1
+307,10.233333,DSCN8625_10e4594e_f00000080_track00004.png,a person is standing in front of a person.,1
+308,10.266667,DSCN8625_10e4594e_f00000140_track00005.png,a person is standing in a hallway with a suitcase.,1
+309,10.300000,DSCN8625_10e4594e_f00000220_track00006.png,a person is standing in a room with a person.,1
+310,10.333333,DSCN8628_320e04ce_f00000010_track00003.png,a person is seen in the middle of a crowd.,1
+311,10.366667,DSCN8628_320e04ce_f00000600_track00006.png,a person is standing in front of a building.,1
+312,10.400000,DSCN8628_320e04ce_f00000610_track00012.png,a person is standing in the doorway and holding a knife.,1
+313,10.433333,DSCN8628_320e04ce_f00000620_track00015.png,a person is standing on a sidewalk with a green umbrella.,1
+314,10.466667,DSCN8628_320e04ce_f00000790_track00017.png,a person is seen in this video.,1
+315,10.500000,DSCN8629_e48dbe9e_f00000000_track00001.png,a person is standing in a room with a hat on.,1
+316,10.533333,DSCN8629_e48dbe9e_f00000200_track00002.png,a person in a blue hat is standing in a room.,1
+317,10.566667,DSCN8630_952af35f_f00000370_track00004.png,a person is seen in the middle of a crowd.,1
+318,10.600000,DSCN8630_952af35f_f00000400_track00005.png,a person is standing in a subway station.,1
+319,10.633333,DSCN8630_952af35f_f00000440_track00006.png,a person is standing in the subway.,1
+320,10.666667,DSCN8630_952af35f_f00000450_track00007.png,a person is seen in the video.,1
+321,10.700000,DSCN8630_952af35f_f00000510_track00009.png,a person is dancing on the dance floor.,1
+322,10.733333,DSCN8630_952af35f_f00000590_track00010.png,a person is standing in front of a mirror.,1
+323,10.766667,DSCN8630_952af35f_f00000610_track00012.png,a person is standing in a room with a blackboard.,1
+324,10.800000,DSCN8638_c1bd6e41_f00000470_track00002.png,a person is seen in the video.,0
+325,10.833333,DSCN8638_c1bd6e41_f00000470_track00003.png,a person is seen in the middle of a subway station.,1
+326,10.866667,DSCN8638_c1bd6e41_f00000470_track00004.png,a person is seen in the video.,0
+327,10.900000,DSCN8638_c1bd6e41_f00000910_track00005.png,a person is seen in the middle of a subway train.,0
+328,10.933333,DSCN8643_4eb01e57_f00000270_track00002.png,a person is dancing on the subway platform.,1
+329,10.966667,DSCN8643_4eb01e57_f00000460_track00006.png,a person is walking down the stairs in a building.,1
+330,11.000000,DSCN8643_4eb01e57_f00000500_track00007.png,a person is seen walking down the hallway.,1
+331,11.033333,DSCN8646_3f7b90e9_f00000470_track00003.png,"a person is seen in the video, while a person is seen on the subway platform.",1
+332,11.066667,DSCN8646_3f7b90e9_f00000520_track00004.png,a person is walking down the hallway.,0
+333,11.100000,DSCN8646_3f7b90e9_f00000540_track00005.png,a person in a white shirt is standing on a chair.,1
+334,11.133333,DSCN8646_3f7b90e9_f00000560_track00006.png,a person is seen in the mirror while he is being his girlfriend.,1
+335,11.166667,DSCN8647_371abe63_f00000130_track00002.png,a person is seen in the middle of a subway station.,0
+336,11.200000,DSCN8650_b89e07bb_f00000000_track00001.png,a person in a black robe is walking down the street.,1
+337,11.233333,DSCN8650_b89e07bb_f00000040_track00003.png,a person is standing on the sidewalk with a bag.,1
+338,11.266667,DSCN8652_ab49e4f5_f00000000_track00001.png,a person in a mask is seen through a window.,1
+339,11.300000,DSCN8652_ab49e4f5_f00000280_track00002.png,a person in a mask is sitting on a train.,1
+340,11.333333,DSCN8654_b401ffce_f00000000_track00001.png,a person in a blue shirt is standing on a sidewalk.,1
+341,11.366667,DSCN8654_b401ffce_f00000030_track00002.png,a person in a blue shirt and black pants is standing on a sidewalk.,1
+342,11.400000,DSCN8654_b401ffce_f00000100_track00004.png,a person in a blue shirt is standing on a sidewalk.,1
+343,11.433333,DSCN8654_b401ffce_f00000450_track00008.png,a person is seen in this video.,0
+344,11.466667,DSCN8662_39bbc083_f00000000_track00001.png,"a person is seen in the video, and the person is seen in the video.",1
+345,11.500000,DSCN8662_39bbc083_f00000280_track00003.png,a person is seen in the middle of a subway station.,1
+346,11.533333,DSCN8662_39bbc083_f00000520_track00004.png,a person is seen in a video.,1
+347,11.566667,DSCN8662_39bbc083_f00000640_track00005.png,a person is standing in front of a sign.,1
+348,11.600000,DSCN8663_d96403aa_f00000000_track00001.png,a person is walking down the street in a suit.,1
+349,11.633333,DSCN8663_d96403aa_f00000000_track00002.png,a person in a suit is walking down the street.,1
+350,11.666667,DSCN8663_d96403aa_f00000040_track00003.png,a person is walking down the subway platform.,1
+351,11.700000,DSCN8663_d96403aa_f00000040_track00004.png,a person is seen in this video of a person being caught by a person.,1
+352,11.733333,DSCN8663_d96403aa_f00000080_track00005.png,a person is seen in the middle of a subway station.,1
+353,11.766667,DSCN8663_d96403aa_f00000270_track00006.png,a person in a white shirt and blue pants is walking down the street.,1
+354,11.800000,DSCN8663_d96403aa_f00000280_track00007.png,a person walking down the street with a backpack.,1
+355,11.833333,DSCN8667_bcd693ae_f00000100_track00004.png,a person in a white shirt and black pants is walking down the hallway.,1
+356,11.866667,DSCN8667_bcd693ae_f00000130_track00006.png,a person is seen in the subway.,0
+357,11.900000,DSCN8667_bcd693ae_f00000700_track00011.png,a person is seen in the middle of a subway station.,0
+358,11.933333,DSCN8667_bcd693ae_f00000770_track00010.png,a person is seen in the subway.,0
+359,11.966667,DSCN8667_bcd693ae_f00000920_track00014.png,a person is seen in the middle of a subway station.,1
+360,12.000000,DSCN8668_7f9009ec_f00000490_track00001.png,a person is standing in front of a door.,0
+361,12.033333,DSCN8669_27c2df22_f00000170_track00002.png,a person in a mask is seen on the subway.,1
+362,12.066667,DSCN8672_ee7c1041_f00000010_track00003.png,a person is standing in front of a mirror.,1
+363,12.100000,DSCN8672_ee7c1041_f00000080_track00001.png,a person is seen walking down the platform.,1
+364,12.133333,DSCN8672_ee7c1041_f00000080_track00005.png,a person is seen walking down the street in a video.,1
+365,12.166667,DSCN8672_ee7c1041_f00000080_track00006.png,a person is seen in the middle of a hallway.,1
+366,12.200000,DSCN8672_ee7c1041_f00000230_track00012.png,a person is seen in a video of a person being caught by a person.,1
+367,12.233333,DSCN8672_ee7c1041_f00000360_track00014.png,a person is seen in this video of a person being caught by a police officer.,1
+368,12.266667,DSCN8677_da506eca_f00000000_track00001.png,a person in a mask is walking down the street.,1
+369,12.300000,DSCN8677_da506eca_f00000000_track00003.png,a person is standing on a platform with their hands in the air.,1
+370,12.333333,DSCN8677_da506eca_f00000100_track00002.png,a person is walking in the hallway.,1
+371,12.366667,DSCN8677_da506eca_f00000120_track00006.png,a person is standing in front of a yellow sign.,1
+372,12.400000,DSCN8680_5dbfd5be_f00000000_track00001.png,a person is seen walking down the subway platform.,1
+373,12.433333,DSCN8680_5dbfd5be_f00000010_track00002.png,a person is seen in the middle of a subway station.,1
+374,12.466667,DSCN8680_5dbfd5be_f00000080_track00003.png,a person is seen in the middle of the subway.,1
+375,12.500000,DSCN8680_5dbfd5be_f00000560_track00005.png,a person is seen in a video posted by a person who was trying to get into a car.,1
+376,12.533333,DSCN8680_5dbfd5be_f00000700_track00006.png,a person is standing in a room with a cell.,1
+377,12.566667,DSCN8683_7b6749d5_f00002070_track00002.png,a person is standing in the kitchen and holding a knife.,1
+378,12.600000,DSCN8683_7b6749d5_f00002630_track00003.png,a person is standing on the sidewalk and holding a person.,1
+379,12.633333,DSCN8683_7b6749d5_f00002730_track00004.png,a person is seen in the middle of a street.,0
+380,12.666667,DSCN8688_b9f6c163_f00000980_track00001.png,a person is standing in front of a mirror.,0
+381,12.700000,DSCN8689_7cc90398_f00000040_track00001.png,a person is seen in the middle of a subway station.,1
+382,12.733333,DSCN8689_7cc90398_f00000100_track00002.png,a person is seen walking down the street in a video.,1
+383,12.766667,DSCN8689_7cc90398_f00000850_track00004.png,a person is seen in the video of a person being caught by a person.,1
+384,12.800000,DSCN8693_5af689ec_f00000070_track00001.png,a person is standing on the platform and holding a cell.,1
+385,12.833333,DSCN8693_5af689ec_f00000600_track00002.png,a person is seen on the subway train.,0
+386,12.866667,DSCN8694_cb045c9c_f00000660_track00006.png,a person is seen in the mirror while he is seen.,1
+387,12.900000,DSCN8694_cb045c9c_f00000730_track00008.png,a person is seen in a video of a person being caught by a person.,0
+388,12.933333,DSCN8694_cb045c9c_f00000880_track00007.png,a person is seen in the shower while a person is seen.,0
+389,12.966667,DSCN8694_cb045c9c_f00001170_track00013.png,a person is sitting on a chair and holding a cell.,1
+390,13.000000,DSCN8694_cb045c9c_f00001450_track00017.png,a person is seen in this video.,1
+391,13.033333,DSCN8694_cb045c9c_f00001520_track00019.png,a person is seen in this video.,1
+392,13.066667,DSCN8699_df5fbe2e_f00000000_track00001.png,a person in a suit is walking down the hallway.,1
+393,13.100000,DSCN8699_df5fbe2e_f00000000_track00002.png,a person in a suit is standing in the hallway.,1
+394,13.133333,DSCN8699_df5fbe2e_f00000010_track00003.png,a person in a suit and tie is standing in an elevator.,1
+395,13.166667,DSCN8699_df5fbe2e_f00000080_track00004.png,a person in a suit and tie is seen on the street.,1
+396,13.200000,DSCN8699_df5fbe2e_f00000260_track00005.png,a person is seen walking down the street.,1
+397,13.233333,DSCN8699_df5fbe2e_f00000380_track00007.png,a person is seen walking down the sidewalk.,1
+398,13.266667,DSCN8700_9f62ed00_f00000040_track00001.png,a person is standing on a subway platform.,1
+399,13.300000,DSCN8700_9f62ed00_f00000210_track00004.png,a person is seen on the screen as he tries to get into the plane.,1
+400,13.333333,DSCN8700_9f62ed00_f00000240_track00002.png,a person is standing in a room with a yellow wall.,0
+401,13.366667,DSCN8700_9f62ed00_f00000340_track00006.png,a person is seen in the mirror while they are trying to get out.,1
+402,13.400000,DSCN8701_94fd6a2c_f00000070_track00001.png,a person is walking down the street with a bag.,1
+403,13.433333,DSCN8701_94fd6a2c_f00000140_track00002.png,a person is standing in the hallway.,1
+404,13.466667,DSCN8705_bdd133e2_f00000420_track00004.png,a person is standing in a room with a gun.,1
+405,13.500000,DSCN8705_bdd133e2_f00000470_track00005.png,a person is standing in a room with a person.,1
+406,13.533333,DSCN8705_bdd133e2_f00000470_track00006.png,a person is seen in the middle of a restaurant.,1
+407,13.566667,DSCN8705_bdd133e2_f00000540_track00007.png,"a person is seen in the video, and is being filmed by a person.",1
+408,13.600000,DSCN8705_bdd133e2_f00000550_track00008.png,"a person is seen in the video, and is being filmed by a police.",0
+409,13.633333,DSCN8705_bdd133e2_f00000550_track00009.png,"a person is seen in the video, and it looks like he is trying to get out.",0
+410,13.666667,DSCN8705_bdd133e2_f00000600_track00010.png,a person is seen in this video.,1
+411,13.700000,DSCN8705_bdd133e2_f00000680_track00011.png,a person is seen in the middle of a video.,0
+412,13.733333,DSCN8709_6fb1d41c_f00000270_track00001.png,a person is seen in a video.,0
+413,13.766667,DSCN8710_4b6cfd58_f00000200_track00001.png,a person is seen in the middle of a crowd.,1
+414,13.800000,DSCN8711_965ec133_f00000070_track00004.png,a person is seen dancing on the street.,1
+415,13.833333,DSCN8711_965ec133_f00000130_track00006.png,a person is walking down the stairs in a subway station.,1
+416,13.866667,DSCN8711_965ec133_f00000160_track00002.png,a person is seen on a bus screen.,1
+417,13.900000,DSCN8711_965ec133_f00000210_track00001.png,a person is standing on the subway platform.,1
+418,13.933333,DSCN8711_965ec133_f00000330_track00010.png,a person is standing in a room with a bag.,1
+419,13.966667,DSCN8711_965ec133_f00000360_track00011.png,a person is walking down the train platform.,1
+420,14.000000,DSCN8711_965ec133_f00000380_track00013.png,a person is standing in the subway.,1
+421,14.033333,DSCN8717_5505d53c_f00000400_track00001.png,a person is seen on the subway platform.,0
+422,14.066667,DSCN8717_5505d53c_f00000410_track00004.png,a person is seen on the subway train.,0
+423,14.100000,DSCN8721_d6ac325e_f00000020_track00002.png,a person is walking down the street with a backpack.,1
+424,14.133333,DSCN8721_d6ac325e_f00000020_track00003.png,a person is walking down the street with a bag.,1
+425,14.166667,DSCN8725_769b4973_f00000510_track00001.png,a person is seen in this video.,1
+426,14.200000,DSCN8725_769b4973_f00000620_track00002.png,a person is walking down the stairs.,1
+427,14.233333,DSCN8727_94a2c1e4_f00000000_track00001.png,a person in a suit is dancing on the floor.,1
+428,14.266667,DSCN8727_94a2c1e4_f00000150_track00004.png,a person is walking down the hallway with a suitcase.,1
+429,14.300000,DSCN8727_94a2c1e4_f00000230_track00002.png,a person is standing in the middle of a mall.,1
+430,14.333333,DSCN8727_94a2c1e4_f00000260_track00006.png,a person is seen in a video posted by the police.,1
+431,14.366667,DSCN8727_94a2c1e4_f00000270_track00005.png,a person is standing on a train platform.,1
+432,14.400000,DSCN8728_0bbcec36_f00000110_track00002.png,a person is seen in this video.,1
+433,14.433333,DSCN8728_0bbcec36_f00000160_track00003.png,a person is standing in front of a mirror.,1
+434,14.466667,DSCN8729_0a69a70b_f00000010_track00003.png,a person is standing in the doorway of a train.,1
+435,14.500000,DSCN8730_34458903_f00000350_track00001.png,a person is dancing in a room with a microphone.,1
+436,14.533333,DSCN8730_34458903_f00000710_track00002.png,a person is standing in a room with a cell.,1
+437,14.566667,DSCN8731_8d2193ba_f00000000_track00001.png,a person is walking down the street with a backpack.,1
+438,14.600000,DSCN8731_8d2193ba_f00000020_track00002.png,a person is walking down the stairs in a building.,1
+439,14.633333,DSCN8731_8d2193ba_f00000060_track00003.png,a person is seen in this video.,1
+440,14.666667,DSCN8731_8d2193ba_f00000590_track00004.png,a person is standing in a hallway with a cell.,1
+441,14.700000,DSCN8731_8d2193ba_f00000660_track00007.png,a person is standing in a store and holding a cell.,1
+442,14.733333,DSCN8731_8d2193ba_f00000730_track00009.png,a person is seen on the subway train.,0
+443,14.766667,DSCN8731_8d2193ba_f00000760_track00010.png,a person is standing in a room with a person.,1
+444,14.800000,DSCN8731_8d2193ba_f00000770_track00011.png,a person is standing in the middle of a mall.,1
+445,14.833333,DSCN8731_8d2193ba_f00000790_track00012.png,a person is standing in the train.,1
+446,14.866667,DSCN8731_8d2193ba_f00000940_track00013.png,a person is standing on a subway train.,1
+447,14.900000,DSCN8731_8d2193ba_f00000980_track00015.png,a person is standing in a store with a cell.,1
+448,14.933333,DSCN8733_27dc7736_f00000000_track00001.png,a person in a suit is standing on a platform.,0
+449,14.966667,DSCN8733_27dc7736_f00000000_track00002.png,a person is seen walking through a gate.,1
+450,15.000000,DSCN8733_27dc7736_f00000130_track00003.png,a person in a suit is seen on the screen.,1
+451,15.033333,DSCN8733_27dc7736_f00000320_track00004.png,a person in a suit and tie is standing on a sidewalk.,1
+452,15.066667,DSCN8733_27dc7736_f00000320_track00005.png,a person in a suit and tie is seen on the street.,1
+453,15.100000,DSCN8733_27dc7736_f00000630_track00007.png,a person is seen in a video of a person being caught by a person.,1
+454,15.133333,DSCN8733_27dc7736_f00001140_track00008.png,a person is standing on a railing and reaching his hand.,1
+455,15.166667,DSCN8733_27dc7736_f00001270_track00009.png,a person is standing in a room with a white coat.,0
+456,15.200000,DSCN8733_27dc7736_f00001310_track00010.png,a person is standing in front of a computer.,0
+457,15.233333,DSCN8734_98e6e296_f00000080_track00002.png,a person is standing in a room with a white shirt.,1
+458,15.266667,DSCN8734_98e6e296_f00000220_track00004.png,a person in a white shirt and black pants is dancing.,1
+459,15.300000,DSCN8734_98e6e296_f00000240_track00005.png,a person in a white shirt and black pants is standing in a room.,1
+460,15.333333,DSCN8734_98e6e296_f00000470_track00007.png,a person is standing on the train platform.,1
+461,15.366667,DSCN8735_5c040013_f00000010_track00001.png,a person is walking down the street in a white shirt.,1
+462,15.400000,DSCN8735_5c040013_f00000030_track00002.png,a person is walking down the subway platform.,1
+463,15.433333,DSCN8735_5c040013_f00000110_track00003.png,a person in a white shirt and black pants is standing on a sidewalk.,1
+464,15.466667,DSCN8735_5c040013_f00000120_track00004.png,a person in a mask is seen walking down the street.,1
+465,15.500000,DSCN8736_a2ca49e9_f00000140_track00002.png,a person is seen on a television screen.,0
+466,15.533333,DSCN8736_a2ca49e9_f00000260_track00003.png,a person is standing in a room with a person.,1
+467,15.566667,DSCN8736_a2ca49e9_f00000370_track00005.png,a person is seen in the mirror while he is trying to get out of the door.,1
+468,15.600000,DSCN8737_5791851f_f00000090_track00003.png,a person is standing in front of a yellow door.,0
+469,15.633333,DSCN8737_5791851f_f00000280_track00005.png,a person in a white shirt is standing in a room.,1
+470,15.666667,DSCN8737_5791851f_f00000380_track00006.png,a person is seen in the middle of a subway station.,1
+471,15.700000,DSCN8738_c6a9e1b3_f00000460_track00002.png,a person in a mask is standing on a subway platform.,1
+472,15.733333,DSCN8738_c6a9e1b3_f00000460_track00008.png,a person in a mask is standing in the hallway.,1
+473,15.766667,DSCN8739_b1436aa3_f00000180_track00002.png,a person in a white shirt and black pants is standing in front of a person wearing a mask.,1
+474,15.800000,DSCN8739_b1436aa3_f00000700_track00006.png,a person is seen on the subway platform.,1
+475,15.833333,DSCN8739_b1436aa3_f00000720_track00008.png,a person is caught by a police officer.,1
+476,15.866667,DSCN8739_b1436aa3_f00000730_track00011.png,a person is dancing on a stage.,1
+477,15.900000,DSCN8740_74e900cf_f00000000_track00002.png,a person is seen walking down the street.,1
+478,15.933333,DSCN8740_74e900cf_f00000010_track00003.png,a person is seen in this video.,1
+479,15.966667,DSCN8740_74e900cf_f00000140_track00005.png,a person in a mask is seen walking down the street.,1
+480,16.000000,DSCN8741_e15088ca_f00000560_track00006.png,a person is seen in the middle of a subway station.,1
+481,16.033333,DSCN8741_e15088ca_f00000710_track00005.png,a person is standing in front of a mirror.,0
+482,16.066667,DSCN8741_e15088ca_f00000710_track00007.png,a person is seen in the mirror while he is trying to get into the door.,1
+483,16.100000,DSCN8741_e15088ca_f00000900_track00008.png,"a person is seen in the video, and is being filmed by a person.",1
+484,16.133333,DSCN8747_006caa10_f00000120_track00003.png,a person is seen walking down the stairs.,1
+485,16.166667,DSCN8747_006caa10_f00000140_track00005.png,a person is seen in this video.,1
+486,16.200000,DSCN8747_006caa10_f00000150_track00004.png,a person is walking down the stairs with a suitcase.,1
+487,16.233333,DSCN8747_006caa10_f00000150_track00006.png,a person is walking down the stairs with a suitcase.,1
+488,16.266667,DSCN8747_006caa10_f00000230_track00007.png,a person is seen walking down the stairs.,1
+489,16.300000,DSCN8747_006caa10_f00000260_track00008.png,a person is seen walking down the street.,1
+490,16.333333,DSCN8747_006caa10_f00000420_track00009.png,a person is seen in this video of a person being caught by a person.,1
+491,16.366667,DSCN8752_b21d5476_f00000000_track00001.png,a person is seen walking down the subway platform.,1
+492,16.400000,DSCN8752_b21d5476_f00000000_track00003.png,a person is seen in the video as they walk down the hallway.,1
+493,16.433333,DSCN8752_b21d5476_f00000010_track00002.png,a person in a white shirt and black skirt is standing in a hallway.,1
+494,16.466667,DSCN8752_b21d5476_f00000080_track00004.png,a person is seen in the elevator.,0
+495,16.500000,DSCN8752_b21d5476_f00000340_track00007.png,a person is seen walking down the subway platform.,1
+496,16.533333,DSCN8755_d272f486_f00000210_track00004.png,a person is standing on a street corner.,0
+497,16.566667,DSCN8755_d272f486_f00002610_track00013.png,a person is standing on a train track.,0
+498,16.600000,DSCN8764_83863f67_f00000400_track00002.png,a person is seen through a glass door.,1
+499,16.633333,DSCN8775_b7d8b267_f00000000_track00001.png,a person is seen in the middle of a street.,1
+500,16.666667,DSCN8775_b7d8b267_f00000080_track00002.png,a person is standing on the subway platform.,1
+501,16.700000,DSCN8775_b7d8b267_f00000080_track00003.png,a person is caught on the subway.,1
+502,16.733333,DSCN8775_b7d8b267_f00000280_track00006.png,a person is seen in the middle of a subway station.,1
+503,16.766667,DSCN8782_112845f9_f00000860_track00002.png,a person is seen on the subway train.,0
+504,16.800000,DSCN8782_112845f9_f00000980_track00005.png,a person is seen on the subway platform.,1
+505,16.833333,DSCN8783_c35476fa_f00000100_track00002.png,a person is seen in the mirror while they are seen.,1
+506,16.866667,DSCN8784_77070b03_f00000130_track00003.png,a person is seen through a window in a train.,1
+507,16.900000,DSCN8785_7bf4d94b_f00000530_track00004.png,a person is seen in the mirror while he is getting his head stuck.,1
+508,16.933333,DSCN8785_7bf4d94b_f00000770_track00008.png,a person is standing in the middle of a subway station.,1
+509,16.966667,DSCN8787_39900f14_f00000000_track00001.png,a person is walking down the street with a backpack.,1
+510,17.000000,DSCN8787_39900f14_f00000030_track00002.png,a person is standing in the doorway and holding a bag.,1
+511,17.033333,DSCN8787_39900f14_f00000060_track00005.png,a person is standing in the hallway.,1
+512,17.066667,DSCN8787_39900f14_f00000250_track00006.png,a person is seen in this video.,1
+513,17.100000,DSCN8789_36114cee_f00000040_track00001.png,a person is seen on the subway platform.,1
+514,17.133333,DSCN8793_86cc8c29_f00000000_track00001.png,a person is seen in a video of a person wearing a mask.,1
+515,17.166667,DSCN8793_86cc8c29_f00000040_track00002.png,a person is seen in a video posted by a person who was trying to get into a car.,1
+516,17.200000,DSCN8793_86cc8c29_f00000250_track00004.png,a person is seen in the mirror while he is seen.,1
+517,17.233333,DSCN8796_eee2b180_f00000350_track00001.png,a person holding a cell phone in their hand.,0
+518,17.266667,DSCN8797_547b1427_f00000170_track00001.png,a person is standing in a room with a sign.,0
+519,17.300000,DSCN8797_547b1427_f00000280_track00003.png,a person is dancing in the kitchen.,1
+520,17.333333,DSCN8798_6475e1c4_f00000000_track00001.png,a person in a white shirt and black pants is walking.,1
+521,17.366667,DSCN8798_6475e1c4_f00000000_track00002.png,a person in a black shirt and shorts is standing in a subway station.,1
+522,17.400000,DSCN8798_6475e1c4_f00000000_track00003.png,a person is walking down the hallway.,1
+523,17.433333,DSCN8798_6475e1c4_f00000030_track00004.png,a person in a suit and tie is walking down the stairs.,1
+524,17.466667,DSCN8802_449e082d_f00000250_track00003.png,a person is seen in a video posted by a police officer.,0
+525,17.500000,DSCN8802_449e082d_f00000380_track00005.png,a person is hugging another person in a room.,1
+526,17.533333,DSCN8802_449e082d_f00000550_track00004.png,a person is being a person in a suit.,1
+527,17.566667,DSCN8802_449e082d_f00000930_track00008.png,a person is standing in front of a person.,1
+528,17.600000,DSCN8802_449e082d_f00000950_track00009.png,a person is seen in a video posted by a person who was not allowed.,1
+529,17.633333,DSCN8803_b58d6019_f00000040_track00002.png,a person is seen in the mirror while he is seen.,0
+530,17.666667,DSCN8803_b58d6019_f00000260_track00005.png,a person is standing in a room with a white shirt.,1
+531,17.700000,DSCN8803_b58d6019_f00000310_track00006.png,a person is trying to get into a toilet.,1
+532,17.733333,DSCN8804_0bc8998a_f00000180_track00001.png,a person is seen in this video.,1
+533,17.766667,DSCN8805_30f7b54d_f00000020_track00001.png,a person is standing on the subway platform.,1
+534,17.800000,DSCN8806_aabd062a_f00000310_track00003.png,a person is standing on the train platform.,1
+535,17.833333,DSCN8808_d7c711f4_f00000000_track00001.png,a person is standing on the sidewalk with a backpack.,1
+536,17.866667,DSCN8808_d7c711f4_f00000000_track00002.png,a person in a blue shirt is standing in front of a refrigerator.,1
+537,17.900000,DSCN8808_d7c711f4_f00000090_track00003.png,a person is standing on the subway platform.,1
+538,17.933333,DSCN8809_29ae1cff_f00000630_track00014.png,a person is standing in a room with a machine.,1
+539,17.966667,DSCN8809_29ae1cff_f00000660_track00015.png,a person is standing in front of a refrigerator.,0
+540,18.000000,DSCN8810_11a9f28a_f00000080_track00001.png,a person in a suit is standing on a sidewalk.,1
+541,18.033333,DSCN8810_11a9f28a_f00000380_track00002.png,a person is seen walking down the hallway.,1
+542,18.066667,DSCN8819_1bb0d8be_f00000000_track00001.png,a person in a brown coat is standing in front of a mirror.,1
+543,18.100000,DSCN8823_1371f4b1_f00000490_track00001.png,a person is standing in the subway.,0
+544,18.133333,DSCN8827_8e799cb8_f00000000_track00001.png,a person in a black dress is standing on a tiled floor.,1
+545,18.166667,DSCN8827_8e799cb8_f00000180_track00002.png,a person in a suit is standing on a tiled floor.,1
+546,18.200000,DSCN8828_d1945977_f00000050_track00001.png,a person standing in a doorway with an umbrella.,1
+547,18.233333,DSCN8828_d1945977_f00001010_track00002.png,a person standing in front of a door.,1
+548,18.266667,DSCN8828_d1945977_f00001350_track00003.png,a person is standing in front of a yellow wall.,0
+549,18.300000,DSCN8828_d1945977_f00001790_track00006.png,a person is standing in a room with a white shirt.,1
+550,18.333333,DSCN8835_03d4ce70_f00000000_track00002.png,a person is walking down the aisle in a yellow shirt.,1
+551,18.366667,DSCN8835_03d4ce70_f00000080_track00001.png,a person in a mask is seen on the phone.,1
+552,18.400000,DSCN8835_03d4ce70_f00000130_track00004.png,a person is seen in the video.,1
+553,18.433333,DSCN8835_03d4ce70_f00000240_track00005.png,a person is dancing on the subway platform.,1
+554,18.466667,DSCN8835_03d4ce70_f00000240_track00007.png,a person is seen in a video posted by the police.,0
+555,18.500000,DSCN8835_03d4ce70_f00000620_track00011.png,a person is walking down the street with a cane.,1
+556,18.533333,DSCN8842_87eddb7d_f00000750_track00002.png,a person is standing in a room with a bag.,1
+557,18.566667,DSCN8842_87eddb7d_f00000750_track00007.png,a person is standing on the sidewalk and holding a bag.,1
+558,18.600000,DSCN8842_87eddb7d_f00000890_track00008.png,a person is seen in the middle of a subway station.,1
+559,18.633333,DSCN8842_87eddb7d_f00000920_track00009.png,a person in a mask is seen on the subway.,1
+560,18.666667,DSCN8842_87eddb7d_f00001020_track00011.png,a person is standing in a room with a red shirt.,0
+561,18.700000,DSCN8842_87eddb7d_f00001060_track00012.png,a person is standing on the subway platform.,1
+562,18.733333,DSCN8843_13adcaa0_f00000000_track00002.png,a person in a black coat and boots is standing on a stage.,1
+563,18.766667,DSCN8843_13adcaa0_f00000090_track00005.png,a person in a black dress is dancing.,0
+564,18.800000,DSCN8843_13adcaa0_f00000120_track00003.png,a person in a black skirt is standing in front of a sign.,1
+565,18.833333,DSCN8843_13adcaa0_f00000150_track00004.png,a person in a black suit is standing on a stage.,1
+566,18.866667,DSCN8843_13adcaa0_f00000690_track00009.png,a person in a black dress is standing on a stage.,1
+567,18.900000,DSCN8844_f7c731b3_f00000210_track00004.png,a person is seen in the mirror while he is seen.,0
+568,18.933333,DSCN8844_f7c731b3_f00000320_track00005.png,a person is standing in a doorway.,1
+569,18.966667,DSCN8847_9f7f2789_f00000010_track00001.png,a person is standing in a room with a person.,1
+570,19.000000,DSCN8847_9f7f2789_f00000200_track00002.png,a person is standing in a room with a microphone.,1
+571,19.033333,DSCN8847_9f7f2789_f00000350_track00003.png,a person is seen in a video taken from a video.,1
+572,19.066667,DSCN8847_9f7f2789_f00000370_track00004.png,a person in a blue shirt is standing in a doorway.,1
+573,19.100000,DSCN8847_9f7f2789_f00000610_track00006.png,a person is standing on a train platform.,0
+574,19.133333,DSCN8847_9f7f2789_f00000870_track00010.png,a person is seen through a window in a subway station.,0
+575,19.166667,DSCN8849_00b33724_f00000160_track00001.png,a person is seen in the video.,1
+576,19.200000,DSCN8851_53bd6334_f00000160_track00001.png,a person is seen walking down the stairs.,1
+577,19.233333,DSCN8851_53bd6334_f00001060_track00004.png,a person is seen in the mirror while they are seen.,1
+578,19.266667,DSCN8851_53bd6334_f00001150_track00006.png,a person is standing on a subway platform.,1
+579,19.300000,DSCN8851_53bd6334_f00001180_track00007.png,a person is seen on the subway platform.,1
+580,19.333333,DSCN8851_53bd6334_f00001310_track00009.png,a person is standing in a bathroom with a cell.,1
+581,19.366667,DSCN8851_53bd6334_f00001320_track00008.png,a person in a white shirt and shorts is walking down the street.,1
+582,19.400000,DSCN8851_53bd6334_f00001500_track00010.png,a person is standing in front of a train.,1
+583,19.433333,DSCN8851_53bd6334_f00001510_track00011.png,a person in shorts and a white shirt is walking down the street.,1
+584,19.466667,DSCN8852_03fd234d_f00000360_track00002.png,a person is seen in the window of a car.,0
+585,19.500000,DSCN8852_03fd234d_f00000590_track00005.png,a person is seen in a video.,1
+586,19.533333,DSCN8854_8928d552_f00000050_track00002.png,a person is standing on a subway platform.,1
+587,19.566667,DSCN8854_8928d552_f00000050_track00003.png,a person is seen in the middle of the subway.,1
+588,19.600000,DSCN8854_8928d552_f00000100_track00001.png,a person is seen in this video.,0
+589,19.633333,DSCN8857_7bc20668_f00000310_track00001.png,a person is standing in a room with a black shirt.,1
+590,19.666667,DSCN8857_7bc20668_f00000920_track00003.png,a person is standing in front of a door.,1
+591,19.700000,DSCN8857_7bc20668_f00000990_track00004.png,a person is standing in a room with a backpack.,1
+592,19.733333,DSCN8857_7bc20668_f00001470_track00009.png,a person is standing on the subway platform.,1
+593,19.766667,DSCN8857_7bc20668_f00001610_track00011.png,a person is standing in front of a red wall.,0
+594,19.800000,DSCN8859_2ea0e5f5_f00000340_track00002.png,a person is seen in the video.,1
+595,19.833333,DSCN8859_2ea0e5f5_f00000560_track00004.png,a person is seen in the middle of a video.,0
+596,19.866667,DSCN8861_d271d3c6_f00000000_track00001.png,a person with a backpack walking down a hallway.,1
+597,19.900000,DSCN8861_d271d3c6_f00000000_track00002.png,a person is standing in front of a computer.,1
+598,19.933333,DSCN8861_d271d3c6_f00000100_track00003.png,a person is standing in front of a machine.,1
+599,19.966667,DSCN8862_2833225a_f00000000_track00002.png,a person is walking down the subway platform.,1
+600,20.000000,DSCN8862_2833225a_f00000110_track00003.png,a person is walking down the sidewalk in a subway station.,1
+601,20.033333,DSCN8862_2833225a_f00000290_track00004.png,a person is walking down the hallway.,1
+602,20.066667,DSCN8862_2833225a_f00000350_track00006.png,a person is standing on the train platform.,0
+603,20.100000,DSCN8862_2833225a_f00000380_track00005.png,a person is standing in the doorway of a train.,1
+604,20.133333,DSCN8862_2833225a_f00000460_track00007.png,a person is walking down the street in a black suit.,1
+605,20.166667,DSCN8862_2833225a_f00000520_track00008.png,a person is walking down the street wearing a mask.,1
+606,20.200000,DSCN8862_2833225a_f00000650_track00009.png,a person is walking down the stairs with a backpack.,1
+607,20.233333,DSCN8867_5b943e04_f00000000_track00002.png,a person in a black suit is standing in a room.,1
+608,20.266667,DSCN8867_5b943e04_f00000000_track00003.png,a person is standing in front of a building.,1
+609,20.300000,DSCN8867_5b943e04_f00000040_track00001.png,a person in a suit is standing in front of a mirror.,1
+610,20.333333,DSCN8869_4911ee5a_f00000000_track00001.png,a person in a mask is seen walking down the street.,1
+611,20.366667,DSCN8869_4911ee5a_f00000110_track00002.png,a person is seen in this image from the video.,1
+612,20.400000,DSCN8870_0a6f3850_f00000000_track00001.png,a person is standing in a room with a bag.,1
+613,20.433333,DSCN8870_0a6f3850_f00000220_track00003.png,a person is standing on the subway platform.,1
+614,20.466667,DSCN8873_afd54f5f_f00000120_track00002.png,a person is standing on a train platform.,1
+615,20.500000,DSCN8873_afd54f5f_f00000130_track00001.png,a person is dancing on a train.,1
+616,20.533333,DSCN8873_afd54f5f_f00000400_track00003.png,a person is seen in the video.,1
+617,20.566667,DSCN8873_afd54f5f_f00000410_track00004.png,a person is walking in the subway.,1
+618,20.600000,DSCN8873_afd54f5f_f00000410_track00005.png,a person is walking down the street in a suit.,1
+619,20.633333,DSCN8873_afd54f5f_f00000430_track00006.png,a person is seen in the subway.,1
+620,20.666667,DSCN8875_d9ef05df_f00000040_track00001.png,a person is seen on the subway platform.,1
+621,20.700000,DSCN8876_f0dacd10_f00000600_track00003.png,a person is standing on a subway platform.,0
+622,20.733333,DSCN8876_f0dacd10_f00000610_track00005.png,a person is walking down the street in a white shirt.,1
+623,20.766667,DSCN8876_f0dacd10_f00000610_track00006.png,a person is walking down the aisle in a subway station.,1
+624,20.800000,DSCN8877_48718bee_f00000090_track00001.png,a person is sitting on a chair and talking to another person.,1
+625,20.833333,DSCN8878_f2a32833_f00000000_track00001.png,a person is standing on a train platform.,1
+626,20.866667,DSCN8878_f2a32833_f00000000_track00002.png,a person is standing in the middle of an airport.,1
+627,20.900000,DSCN8878_f2a32833_f00000140_track00003.png,a person is standing on the subway platform.,1
+628,20.933333,DSCN8879_94cf9aa5_f00000000_track00001.png,a person is standing in a hallway with a person.,1
+629,20.966667,DSCN8879_94cf9aa5_f00000000_track00002.png,a person is standing on the subway platform.,1
+630,21.000000,DSCN8879_94cf9aa5_f00000340_track00004.png,a person is standing in front of a mirror.,1
+631,21.033333,DSCN8879_94cf9aa5_f00000340_track00005.png,a person is standing in the middle of a subway station.,1
+632,21.066667,DSCN8881_3a623885_f00000450_track00007.png,a person is seen in the window of a store.,0
+633,21.100000,DSCN8881_3a623885_f00000570_track00009.png,a person is riding on a subway train.,0
+634,21.133333,DSCN8881_3a623885_f00000700_track00010.png,a person is running through a window.,0
+635,21.166667,DSCN8885_21a52a03_f00000000_track00002.png,a person is seen in this video.,1
+636,21.200000,DSCN8885_21a52a03_f00000050_track00003.png,a person is walking down the street with a backpack.,1
+637,21.233333,DSCN8885_21a52a03_f00000310_track00004.png,a person is seen in this video.,1
+638,21.266667,DSCN8885_21a52a03_f00000310_track00005.png,"a person is seen in the video, and is being filmed by a person.",1
+639,21.300000,DSCN8886_f7eea3b5_f00000050_track00001.png,a person is dancing on the dance floor.,1
+640,21.333333,DSCN8886_f7eea3b5_f00000220_track00004.png,a person is seen in the video.,0
+641,21.366667,DSCN8886_f7eea3b5_f00000220_track00005.png,a person is seen on the subway platform.,1
+642,21.400000,DSCN8890_f8526f8d_f00000570_track00006.png,a person is seen in the middle of the subway.,0
+643,21.433333,DSCN8893_709e70a9_f00000110_track00001.png,a person is walking down the street with a bag.,1
+644,21.466667,DSCN8893_709e70a9_f00000180_track00002.png,a person is walking down the hallway with a mask on.,1
+645,21.500000,DSCN8893_709e70a9_f00000180_track00003.png,a person is walking down the stairs.,1
+646,21.533333,DSCN8894_99fbf129_f00000000_track00001.png,a person is standing in a hallway with a cell.,1
+647,21.566667,DSCN8894_99fbf129_f00000000_track00002.png,a person is standing in a room with a person.,1
+648,21.600000,DSCN8894_99fbf129_f00000010_track00003.png,a person is standing in the middle of a hallway.,1
+649,21.633333,DSCN8896_c18b1a1b_f00000220_track00001.png,a person is seen in this video.,1
+650,21.666667,DSCN8896_c18b1a1b_f00000310_track00002.png,a person is standing in front of a large screen.,0
+651,21.700000,DSCN8898_bb1ee69c_f00000000_track00001.png,a person is standing in the hallway with a bag.,1
+652,21.733333,DSCN8898_bb1ee69c_f00000310_track00004.png,a person is standing on a subway platform.,1
+653,21.766667,DSCN8899_8d413824_f00000040_track00001.png,a person is seen in this video.,1
+654,21.800000,DSCN8899_8d413824_f00000060_track00002.png,a person is seen dancing on the street.,1
+655,21.833333,DSCN8901_4960d707_f00000000_track00001.png,a person is walking down the sidewalk with a bag.,1
+656,21.866667,DSCN8901_4960d707_f00000000_track00002.png,a person walking down the sidewalk with a black shirt.,1
+657,21.900000,DSCN8901_4960d707_f00000270_track00003.png,a person in a yellow raincoat is walking down the street.,1
+658,21.933333,DSCN8907_27857282_f00000000_track00001.png,a person is walking down the sidewalk with a backpack.,1
+659,21.966667,DSCN8907_27857282_f00000070_track00002.png,a person is walking down the street with a bag.,1
+660,22.000000,DSCN8907_27857282_f00000140_track00003.png,a person walking down the street with a bag.,1
+661,22.033333,DSCN8907_27857282_f00000210_track00004.png,a person in a mask is seen on the subway.,1
+662,22.066667,DSCN8915_e001b9f4_f00000760_track00004.png,a person walking down a platform with a bag.,1
+663,22.100000,DSCN8915_e001b9f4_f00000780_track00006.png,a person is walking down the platform with a suitcase.,1
+664,22.133333,DSCN8920_03855ecd_f00000150_track00001.png,a person is seen in the middle of a video.,1
+665,22.166667,DSCN8926_34356d01_f00000010_track00001.png,a person is walking down the hallway.,1
+666,22.200000,DSCN8926_34356d01_f00000050_track00003.png,a person is standing in front of a crowd.,1
+667,22.233333,DSCN8926_34356d01_f00000240_track00002.png,a person is seen walking down the subway platform.,1
+668,22.266667,DSCN8926_34356d01_f00000330_track00006.png,a person is seen dancing in the hallway.,1
+669,22.300000,DSCN8926_34356d01_f00000460_track00007.png,a person is standing in front of a store.,0
+670,22.333333,DSCN8926_34356d01_f00000470_track00008.png,a person is seen in a video posted by a person who was trying to get into a car.,1
+671,22.366667,DSCN8927_a8ae3e38_f00000000_track00001.png,a person is walking down the platform with a backpack.,1
+672,22.400000,DSCN8927_a8ae3e38_f00000030_track00002.png,a person is sitting on a chair in the hallway.,1
+673,22.433333,DSCN8927_a8ae3e38_f00000120_track00003.png,a person in a school uniform is seen on the screen.,1
+674,22.466667,DSCN8927_a8ae3e38_f00000310_track00005.png,a person is sitting on a chair in a store.,1
+675,22.500000,DSCN8927_a8ae3e38_f00000500_track00006.png,a person is seen in this video.,1
+676,22.533333,DSCN8935_df4b424e_f00000000_track00002.png,a person is standing on the stairs.,1
+677,22.566667,DSCN8935_df4b424e_f00000850_track00004.png,a person is standing on a train platform.,0
+678,22.600000,DSCN8944_e8a48857_f00000270_track00003.png,a person is standing in front of a large screen.,0
+679,22.633333,DSCN8944_e8a48857_f00000390_track00002.png,a person is seen in this video of a person being caught by a train.,1
+680,22.666667,DSCN8944_e8a48857_f00000390_track00004.png,a person is seen in the middle of a subway station.,1
+681,22.700000,DSCN8944_e8a48857_f00000480_track00006.png,a person is seen on the subway platform.,1
+682,22.733333,DSCN8944_e8a48857_f00000480_track00007.png,a person is seen in this video.,1
+683,22.766667,DSCN8944_e8a48857_f00000540_track00008.png,a person is walking down the subway.,1
+684,22.800000,DSCN8944_e8a48857_f00000580_track00009.png,a person is standing in a room with a cell.,1
+685,22.833333,DSCN8944_e8a48857_f00000580_track00010.png,a person is standing on a train platform.,1
+686,22.866667,DSCN8944_e8a48857_f00000590_track00011.png,a person is standing in a room with a white shirt.,1
+687,22.900000,DSCN8944_e8a48857_f00000670_track00012.png,a person is standing on the platform with a backpack.,1
+688,22.933333,DSCN8944_e8a48857_f00000860_track00015.png,a person is seen on the subway platform as he is being taken.,1
+689,22.966667,DSCN8944_e8a48857_f00000950_track00017.png,a person is seen in the middle of a subway train.,1
+690,23.000000,DSCN8946_fdf2fae9_f00000220_track00007.png,a person is seen in the video.,0
+691,23.033333,DSCN8946_fdf2fae9_f00000360_track00009.png,a person is seen in the mirror while he is seen.,1
+692,23.066667,DSCN8946_fdf2fae9_f00000860_track00015.png,a person is seen in the video.,0
+693,23.100000,DSCN8947_32e16dc6_f00000070_track00001.png,a person is walking down the subway platform.,0
+694,23.133333,DSCN8947_32e16dc6_f00000230_track00005.png,a person is seen in the mirror while he is being filmed.,1
+695,23.166667,DSCN8948_b7be918d_f00000800_track00010.png,a person is seen in the hallway of a building.,1
+696,23.200000,DSCN8948_b7be918d_f00000870_track00011.png,a person is seen in the video.,1
+697,23.233333,DSCN8948_b7be918d_f00000870_track00012.png,a person is standing in a room with a cell.,1
+698,23.266667,DSCN8948_b7be918d_f00000970_track00014.png,a person is standing in a room with a knife.,0
+699,23.300000,DSCN8948_b7be918d_f00000980_track00015.png,a person is standing in a room with a blue chair.,1
+700,23.333333,DSCN8948_b7be918d_f00001030_track00016.png,a person is seen in the subway.,1
+701,23.366667,DSCN8950_09f1c968_f00001010_track00011.png,a person is seen walking down the stairs.,1
+702,23.400000,DSCN8952_47823119_f00000040_track00002.png,a person is standing on the subway platform.,1
+703,23.433333,DSCN8952_47823119_f00000180_track00003.png,a person is standing on the subway platform.,1
+704,23.466667,DSCN8952_47823119_f00000200_track00004.png,"a person is seen in the video, and the person is seen in the video.",1
+705,23.500000,DSCN8952_47823119_f00000300_track00006.png,a person is seen on the subway train.,1
+706,23.533333,DSCN8952_47823119_f00000300_track00007.png,a person is seen in the video of a person being caught by a person.,1
+707,23.566667,DSCN8954_af2f340c_f00000280_track00002.png,a person in a white shirt and brown pants.,1
+708,23.600000,DSCN8954_af2f340c_f00000390_track00006.png,a person is standing in a room with a dog.,1
+709,23.633333,DSCN8954_af2f340c_f00000490_track00007.png,a person is seen walking down the sidewalk.,1
+710,23.666667,DSCN8954_af2f340c_f00000500_track00008.png,a person is seen in this video.,1
+711,23.700000,DSCN8959_100c92ee_f00000050_track00002.png,a person in a white shirt is standing in a doorway.,1
+712,23.733333,DSCN8960_87e637f7_f00000270_track00001.png,a person is seen in this video.,1
+713,23.766667,DSCN8960_87e637f7_f00000290_track00002.png,a person is standing in front of a computer.,1
+714,23.800000,DSCN8963_418a594d_f00001010_track00011.png,a person walking down a hallway with a black and white background.,0
+715,23.833333,DSCN8963_418a594d_f00001040_track00009.png,a person is seen walking down the street.,1
+716,23.866667,DSCN8963_418a594d_f00001060_track00012.png,a person is seen in this video.,1
+717,23.900000,DSCN8963_418a594d_f00001110_track00014.png,"a person is seen in the video, while they are walking down the street.",1
+718,23.933333,DSCN8963_418a594d_f00001140_track00015.png,a person is standing in front of a building.,1
+719,23.966667,DSCN8963_418a594d_f00001140_track00016.png,a person is walking down the street with a bag.,1
+720,24.000000,DSCN8966_4bb97104_f00000170_track00003.png,a person in a hat is walking down the train platform.,1
+721,24.033333,DSCN8966_4bb97104_f00000190_track00002.png,a person in a hat is seen on the subway platform.,1
+722,24.066667,DSCN8966_4bb97104_f00000260_track00004.png,a person is seen dancing in the middle school hallway.,1
+723,24.100000,DSCN8970_cf462633_f00000290_track00004.png,a person in a black vest is seen on the subway platform.,1
+724,24.133333,DSCN8970_cf462633_f00000490_track00003.png,a person is seen walking down the subway platform.,1
+725,24.166667,DSCN8970_cf462633_f00000610_track00007.png,a person is standing in a room with a phone.,1
+726,24.200000,DSCN8971_71ebb408_f00000130_track00005.png,a person is seen in the window of a train.,0
+727,24.233333,DSCN8971_71ebb408_f00000410_track00009.png,a person is standing in a doorway with a black jacket.,0
+728,24.266667,DSCN8972_ea41f255_f00000340_track00003.png,a person is seen in a video posted by a person who was not allowed.,1
+729,24.300000,DSCN8972_ea41f255_f00000380_track00002.png,a person is seen in a video posted by a person who was not allowed.,1
+730,24.333333,DSCN8973_2cef74b6_f00000860_track00003.png,a person is seen in the elevator.,1
+731,24.366667,DSCN8973_2cef74b6_f00001000_track00008.png,a person is seen on the subway platform.,1
+732,24.400000,DSCN8973_2cef74b6_f00001300_track00014.png,a person is seen in the video.,1
+733,24.433333,DSCN8977_1079c0c5_f00000000_track00001.png,a person in a white shirt and black shorts is walking down a subway platform.,1
+734,24.466667,DSCN8977_1079c0c5_f00000000_track00003.png,a person is walking down the hallway in a building.,1
+735,24.500000,DSCN8977_1079c0c5_f00000000_track00004.png,a person is seen in the middle of the mall.,1
+736,24.533333,DSCN8977_1079c0c5_f00000130_track00002.png,a person is standing in an airport with a suitcase.,1
+737,24.566667,DSCN8977_1079c0c5_f00000410_track00009.png,a person is walking down the subway platform.,1
+738,24.600000,DSCN8977_1079c0c5_f00000420_track00010.png,a person is walking down the subway platform.,1
+739,24.633333,DSCN8977_1079c0c5_f00000440_track00011.png,a person is walking down the subway platform.,1
+740,24.666667,DSCN8977_1079c0c5_f00000590_track00012.png,a person is walking down the train platform.,1
+741,24.700000,DSCN8986_d48ed567_f00000570_track00002.png,a person is seen on the subway platform.,1
+742,24.733333,DSCN8989_2b3f546e_f00000600_track00001.png,a person wearing a mask is seen in this video.,1
+743,24.766667,DSCN8989_2b3f546e_f00001010_track00002.png,a person is walking down the street in a city.,0
+744,24.800000,DSCN9009_e8696d87_f00001920_track00001.png,a person is standing on a sidewalk with a white shirt.,1
+745,24.833333,DSCN9009_e8696d87_f00002070_track00002.png,a person is standing on the sidewalk and holding a cell.,1
+746,24.866667,DSCN9010_8c8cf0eb_f00000240_track00001.png,a person is standing in the middle of a street.,1
+747,24.900000,DSCN9011_9f027cf3_f00000530_track00001.png,a person is walking down a dark street.,0
+748,24.933333,DSCN9011_9f027cf3_f00008300_track00002.png,a person is seen in the dark.,0
+749,24.966667,DSCN9025_d8683062_f00000030_track00001.png,a person is seen in the mirror of a train.,0
+750,25.000000,DSCN9025_d8683062_f00000050_track00002.png,a person is seen in the mirror of a train.,1
+751,25.033333,DSCN9025_d8683062_f00000090_track00003.png,a person is standing in the doorway of a train.,1
+752,25.066667,DSCN9025_d8683062_f00000150_track00004.png,a person is seen in the mirror while he is trying to get out of the car.,1
+753,25.100000,DSCN9025_d8683062_f00000160_track00005.png,a person is walking down the street with a mask on.,1
+754,25.133333,DSCN9025_d8683062_f00000180_track00006.png,a person in a red dress is standing in front of a mirror.,1
+755,25.166667,DSCN9028_4a5e26fc_f00000000_track00001.png,a person in a camouflage print jumps into a shopping cart.,1
+756,25.200000,DSCN9028_4a5e26fc_f00000400_track00002.png,a person in a dress is walking down the street.,1
+757,25.233333,DSCN9045_5dc14770_f00000000_track00001.png,a person is seen in the hallway of a building.,1
+758,25.266667,DSCN9045_5dc14770_f00000000_track00002.png,a person is seen dancing in the hallway.,1
+759,25.300000,DSCN9045_5dc14770_f00000010_track00003.png,a person is dancing in the hallway.,1
+760,25.333333,DSCN9045_5dc14770_f00000030_track00005.png,a person is dancing in the street.,1
+761,25.366667,DSCN9045_5dc14770_f00000210_track00004.png,a person is standing in the hallway with a cell phone.,1
+762,25.400000,DSCN9045_5dc14770_f00000240_track00006.png,a person is seen dancing in the hallway.,1
+763,25.433333,DSCN9045_5dc14770_f00000240_track00007.png,a person is standing on a street with a guitar.,1
+764,25.466667,DSCN9045_5dc14770_f00000710_track00009.png,a person is standing in front of a door.,0
+765,25.500000,DSCN9048_b709d610_f00000130_track00002.png,a person is seen in this video.,1
+766,25.533333,DSCN9052_966ed72a_f00000230_track00004.png,a person is seen through a glass door.,0
+767,25.566667,DSCN9052_966ed72a_f00000410_track00003.png,a person is seen in the video.,0
+768,25.600000,DSCN9052_966ed72a_f00000680_track00008.png,a person is standing in a room with a dog.,0
+769,25.633333,DSCN9052_966ed72a_f00000770_track00007.png,a person is standing in a room with a camera.,1
+770,25.666667,DSCN9054_8a0378bf_f00000000_track00004.png,a person is being fucked by a person.,1
+771,25.700000,DSCN9054_8a0378bf_f00000000_track00005.png,a person is standing on a train platform.,1
+772,25.733333,DSCN9054_8a0378bf_f00000010_track00003.png,a person is sitting on a train and holding a cell.,1
+773,25.766667,DSCN9054_8a0378bf_f00000620_track00009.png,a person is riding on a train with a bear.,1
+774,25.800000,DSCN9054_8a0378bf_f00001090_track00013.png,a person is standing in front of a train.,1
+775,25.833333,DSCN9054_8a0378bf_f00001160_track00018.png,a person is seen in the video.,1
+776,25.866667,DSCN9054_8a0378bf_f00001260_track00019.png,a person is standing on the platform with a suitcase.,1
+777,25.900000,DSCN9056_2eb51e71_f00000000_track00001.png,a person is standing in a subway station.,1
+778,25.933333,DSCN9056_2eb51e71_f00000000_track00002.png,a person is walking down the stairs.,1
+779,25.966667,DSCN9056_2eb51e71_f00000000_track00003.png,a person is walking in the hallway.,1
+780,26.000000,DSCN9056_2eb51e71_f00000060_track00005.png,a person is seen in this video.,1
+781,26.033333,DSCN9056_2eb51e71_f00000070_track00004.png,a person is seen in this video.,1
+782,26.066667,DSCN9057_024a10e2_f00000130_track00001.png,a person is standing in front of a door.,1
+783,26.100000,DSCN9057_024a10e2_f00000200_track00002.png,a person is seen walking down the subway platform.,1
+784,26.133333,DSCN9058_fee89913_f00000000_track00001.png,a person is standing in front of a person.,1
+785,26.166667,DSCN9058_fee89913_f00000000_track00002.png,a person is standing in a room with a microphone.,1
+786,26.200000,DSCN9058_fee89913_f00000000_track00003.png,a person in blue pants is standing in front of a white door.,1
+787,26.233333,DSCN9058_fee89913_f00000000_track00004.png,a person in a black shirt and white sneakers is standing on a subway platform.,1
+788,26.266667,DSCN9058_fee89913_f00000000_track00005.png,a person is standing in a room with a gun.,1
+789,26.300000,DSCN9058_fee89913_f00000000_track00006.png,a person is standing in a room with a yellow bag.,1
+790,26.333333,DSCN9058_fee89913_f00000010_track00008.png,a person is standing in a room with a backpack.,1
+791,26.366667,DSCN9058_fee89913_f00000050_track00007.png,a person is standing in the subway station.,1
+792,26.400000,DSCN9058_fee89913_f00000070_track00010.png,a person is standing in a subway station.,1
+793,26.433333,DSCN9058_fee89913_f00000090_track00011.png,a person is standing in a hallway with a bag.,1
+794,26.466667,DSCN9058_fee89913_f00000240_track00012.png,a person is standing in the hallway with a yellow bag.,1
+795,26.500000,DSCN9058_fee89913_f00000470_track00013.png,"a person is seen in the video, while a person is seen in the background.",1
+796,26.533333,DSCN9058_fee89913_f00000490_track00014.png,a person is seen in the middle of the subway station.,1
+797,26.566667,DSCN9059_14c53c5a_f00000000_track00002.png,a person is seen dancing in the hallway.,1
+798,26.600000,DSCN9059_14c53c5a_f00000000_track00003.png,a person is seen in the middle of a subway station.,1
+799,26.633333,DSCN9059_14c53c5a_f00000070_track00004.png,a person is seen dancing in the middle of a mall.,0
+800,26.666667,DSCN9059_14c53c5a_f00000130_track00005.png,a person is seen in this video.,1
+801,26.700000,DSCN9059_14c53c5a_f00000240_track00006.png,a person is standing in front of a door.,0
+802,26.733333,DSCN9059_14c53c5a_f00000330_track00001.png,a person is seen in the mirror while he is trying to get into the room.,1
+803,26.766667,DSCN9059_14c53c5a_f00000480_track00008.png,a person is seen in the window of a building.,0
+804,26.800000,DSCN9059_14c53c5a_f00000540_track00009.png,a person is standing on a train platform.,0
+805,26.833333,DSCN9059_14c53c5a_f00000690_track00012.png,a person is seen in the middle of a video.,0
+806,26.866667,DSCN9060_feb457c3_f00000140_track00002.png,a person is seen in a glass door.,0
+807,26.900000,DSCN9060_feb457c3_f00000520_track00005.png,a person is seen in a video.,1
+808,26.933333,DSCN9060_feb457c3_f00000810_track00006.png,a person is walking down the hallway with a backpack.,1
+809,26.966667,DSCN9060_feb457c3_f00000990_track00007.png,a person is walking down the hallway with a bag.,1
+810,27.000000,DSCN9060_feb457c3_f00001070_track00008.png,a person in a hospital gown is seen in this video.,1
+811,27.033333,DSCN9069_9b705c4b_f00000000_track00001.png,a person is walking down the aisle in a train.,1
+812,27.066667,DSCN9069_9b705c4b_f00000010_track00002.png,a person is walking down the aisle in a subway station.,1
+813,27.100000,DSCN9069_9b705c4b_f00000160_track00005.png,a person is dancing in a room with a person.,1
+814,27.133333,DSCN9069_9b705c4b_f00000260_track00007.png,a person is seen in the middle of the subway station.,1
+815,27.166667,DSCN9069_9b705c4b_f00000280_track00008.png,a person is seen in the middle of a subway station.,1
+816,27.200000,DSCN9069_9b705c4b_f00000280_track00009.png,a person is walking down the street with a backpack.,1
+817,27.233333,DSCN9069_9b705c4b_f00000430_track00006.png,a person is standing in the middle of a subway station.,1
+818,27.266667,DSCN9069_9b705c4b_f00000660_track00011.png,a person is taking a picture of a person in a subway station.,1
+819,27.300000,DSCN9073_9c7e01cc_f00000050_track00001.png,a person is standing in front of a door.,0
+820,27.333333,DSCN9073_9c7e01cc_f00000430_track00005.png,a person is walking down the street with a bag.,0
+821,27.366667,DSCN9073_9c7e01cc_f00000480_track00006.png,a person is seen in the middle of a video.,0
+822,27.400000,DSCN9089_632ae51f_f00000000_track00005.png,a person standing on a sidewalk with a backpack.,1
+823,27.433333,DSCN9089_632ae51f_f00000000_track00006.png,a person standing on a platform with a cell.,1
+824,27.466667,DSCN9089_632ae51f_f00000000_track00008.png,a person is seen in the video.,1
+825,27.500000,DSCN9089_632ae51f_f00000010_track00002.png,a person is seen in the middle of a subway station.,1
+826,27.533333,DSCN9089_632ae51f_f00000020_track00009.png,a person standing on a platform with a cell.,1
+827,27.566667,DSCN9089_632ae51f_f00000040_track00001.png,a person is seen walking down the street.,1
+828,27.600000,DSCN9089_632ae51f_f00000040_track00007.png,a person is standing on the sidewalk with a bag.,1
+829,27.633333,DSCN9089_632ae51f_f00000060_track00004.png,a person standing on a platform with a cell.,1
+830,27.666667,DSCN9089_632ae51f_f00000060_track00010.png,a person is standing on the sidewalk with a child.,1
+831,27.700000,DSCN9089_632ae51f_f00000420_track00012.png,a person is seen in a video posted by the police.,1
+832,27.733333,DSCN9089_632ae51f_f00000430_track00011.png,a person is seen in a video taken from a video camera.,0
+833,27.766667,DSCN9092_2aac5009_f00000280_track00001.png,a person is standing in front of a large screen.,0
+834,27.800000,DSCN9092_2aac5009_f00000280_track00002.png,a person is standing in front of a large screen.,0
+835,27.833333,DSCN9092_2aac5009_f00000450_track00003.png,a person is standing in front of a large sign.,0
+836,27.866667,DSCN9092_2aac5009_f00000530_track00004.png,a person is standing in front of a large sign.,0
+837,27.900000,DSCN9094_6242c906_f00000480_track00007.png,a person standing in front of a poster.,0
+838,27.933333,DSCN9096_c167e447_f00000730_track00006.png,a person is walking down the stairs.,1
+839,27.966667,DSCN9100_ec055587_f00000040_track00002.png,a person is seen in the middle of a subway station.,1
+840,28.000000,DSCN9100_ec055587_f00000200_track00003.png,a person is seen in the window of a building.,0
+841,28.033333,DSCN9104_f4a019bc_f00000040_track00003.png,a person is seen in the window of a store.,1
+842,28.066667,DSCN9104_f4a019bc_f00000290_track00004.png,a person is seen in the window of a store.,1
+843,28.100000,DSCN9104_f4a019bc_f00000410_track00005.png,a person is seen in the window of a subway train.,1
+844,28.133333,DSCN9104_f4a019bc_f00000590_track00006.png,a person is seen in the window of a subway train.,0
+845,28.166667,DSCN9104_f4a019bc_f00000670_track00007.png,a person is seen in the window of a store.,1
+846,28.200000,DSCN9104_f4a019bc_f00000740_track00009.png,a person is seen in the window of a store.,0
+847,28.233333,DSCN9107_044c6e0c_f00000070_track00001.png,a person is seen in the doorway of a building.,1
+848,28.266667,DSCN9107_044c6e0c_f00000440_track00002.png,a person is seen walking down the street.,1
+849,28.300000,DSCN9109_defe9e6e_f00000940_track00001.png,a person is seen in the window of a building.,0
+850,28.333333,DSCN9109_defe9e6e_f00001160_track00002.png,a person is walking on the train tracks.,0
+851,28.366667,DSCN9109_defe9e6e_f00001160_track00003.png,a person is standing on a pole in the middle of a street.,0
+852,28.400000,DSCN9116_5b792e29_f00000830_track00005.png,a person is seen in the video.,0
+853,28.433333,DSCN9116_5b792e29_f00000990_track00006.png,a person is standing in front of a door.,0
+854,28.466667,DSCN9117_68a34309_f00000000_track00001.png,a person is standing on the sidewalk with a backpack.,1
+855,28.500000,DSCN9117_68a34309_f00000110_track00002.png,a person standing on a sidewalk with a backpack.,1
+856,28.533333,DSCN9117_68a34309_f00000200_track00003.png,a person is walking down the stairs.,1
+857,28.566667,DSCN9117_68a34309_f00000230_track00004.png,a person in a school uniform is standing on the sidewalk.,1
+858,28.600000,DSCN9117_68a34309_f00000300_track00005.png,a person in a white shirt and black pants is standing on a platform.,1
+859,28.633333,DSCN9118_adefca05_f00000340_track00003.png,a person is standing in the middle of a subway station.,1
+860,28.666667,DSCN9120_164157ad_f00000140_track00001.png,a person is standing on the platform and holding onto a bag.,1
+861,28.700000,DSCN9120_164157ad_f00000160_track00002.png,a person is walking on the platform.,1
+862,28.733333,DSCN9126_bf9bab3d_f00000030_track00001.png,a person is standing on a platform with a bag.,1
+863,28.766667,DSCN9126_bf9bab3d_f00000250_track00002.png,a person is seen in a video posted by the police.,1
+864,28.800000,DSCN9126_bf9bab3d_f00000330_track00003.png,a person is standing on a platform with a bag.,1
+865,28.833333,DSCN9126_bf9bab3d_f00000700_track00004.png,a person is seen in the doorway of a building.,1
+866,28.866667,DSCN9126_bf9bab3d_f00000710_track00005.png,a person is seen in the doorway of a building.,1
+867,28.900000,DSCN9126_bf9bab3d_f00000800_track00006.png,a person is seen in the doorway of a subway station.,1
+868,28.933333,DSCN9126_bf9bab3d_f00001000_track00007.png,a person is standing in a doorway with a bag.,1
+869,28.966667,DSCN9126_bf9bab3d_f00001320_track00008.png,a person is standing on a subway platform.,1
+870,29.000000,DSCN9127_482142bd_f00000180_track00001.png,a person is seen in the rear of a car.,0
+871,29.033333,DSCN9131_dd7f724b_f00000110_track00002.png,a person is walking down the street in a white shirt.,1
+872,29.066667,DSCN9131_dd7f724b_f00000120_track00003.png,a person is walking down the street in a white shirt.,1
+873,29.100000,DSCN9131_dd7f724b_f00000170_track00004.png,a person is seen in the window of a building.,0
+874,29.133333,DSCN9132_04955629_f00000390_track00001.png,a person is seen in the mirror while he is trying to get into the door.,1
+875,29.166667,DSCN9135_380b21e7_f00000010_track00001.png,a person is walking down the street with a backpack.,0
+876,29.200000,DSCN9135_380b21e7_f00000020_track00002.png,a person is walking down the stairs in a building.,1
+877,29.233333,DSCN9135_380b21e7_f00000100_track00003.png,a person is seen in this video.,1
+878,29.266667,DSCN9135_380b21e7_f00000140_track00004.png,a person is seen in the window of a store.,0
+879,29.300000,DSCN9135_380b21e7_f00000180_track00005.png,a person is seen in the video.,1
+880,29.333333,DSCN9135_380b21e7_f00000180_track00006.png,a person is seen in the middle of a video.,1
+881,29.366667,DSCN9135_380b21e7_f00000410_track00007.png,a person is standing in front of a door.,1
+882,29.400000,DSCN9135_380b21e7_f00000490_track00009.png,a person is standing in front of a building.,1
+883,29.433333,DSCN9135_380b21e7_f00000740_track00011.png,a person is walking down the stairs.,1
+884,29.466667,DSCN9135_380b21e7_f00000820_track00012.png,a person is walking down the stairs with a backpack.,0
+885,29.500000,DSCN9135_380b21e7_f00001410_track00013.png,a person is seen through a glass door.,0
+886,29.533333,DSCN9149_d1ffb7d5_f00000530_track00001.png,a person is standing in the doorway of a building.,0
+887,29.566667,DSCN9149_d1ffb7d5_f00000840_track00002.png,a person is seen in the doorway of a building.,1
+888,29.600000,DSCN9156_361ef47e_f00000010_track00002.png,a person in orange is walking down the stairs.,1
+889,29.633333,DSCN9156_361ef47e_f00000060_track00003.png,a person in orange pants is seen on a boat.,1
+890,29.666667,DSCN9156_361ef47e_f00000440_track00004.png,a person in an orange jumpsuit is seen on the subway platform.,1
+891,29.700000,DSCN9156_361ef47e_f00000500_track00005.png,a person in orange pants is seen on the deck of a boat.,1
+892,29.733333,DSCN9156_361ef47e_f00000590_track00006.png,a person in an orange jumpsuit is seen on the screen.,1
+893,29.766667,DSCN9156_361ef47e_f00000740_track00007.png,a person sitting on a bench in front of a building.,1
+894,29.800000,DSCN9156_361ef47e_f00000870_track00008.png,a person in an orange shirt is walking down the stairs.,1
+895,29.833333,DSCN9157_e9907e80_f00000000_track00003.png,a person in blue jumps and a person in orange jumps is seen in this video.,1
+896,29.866667,DSCN9157_e9907e80_f00000000_track00004.png,a person in blue jumps and a person in orange jumps is seen in this video.,1
+897,29.900000,DSCN9157_e9907e80_f00000000_track00005.png,a person standing in front of a building.,1
+898,29.933333,DSCN9157_e9907e80_f00000180_track00006.png,a person in orange is seen dancing on a wooden deck.,1
+899,29.966667,DSCN9157_e9907e80_f00000620_track00007.png,a person is seen in a video posted by the police.,1
+900,30.000000,DSCN9157_e9907e80_f00000780_track00002.png,a person in an orange jumpsuit is seen in this image.,1
+901,30.033333,DSCN9157_e9907e80_f00001000_track00008.png,a person is seen in the doorway of a building.,1
+902,30.066667,DSCN9157_e9907e80_f00001330_track00009.png,a person in an orange jumpsuit is seen on the street.,1
+903,30.100000,DSCN9157_e9907e80_f00001330_track00010.png,a person in an orange shirt is seen on the street.,1
+904,30.133333,DSCN9157_e9907e80_f00001440_track00011.png,a person in blue jumps and a blue jumps is seen in this video.,1
+905,30.166667,DSCN9157_e9907e80_f00001680_track00012.png,a person is standing in front of a door.,1
+906,30.200000,DSCN9164_d36427da_f00000320_track00001.png,a person in a skirt is walking down the street.,0
+907,30.233333,DSCN9168_8c58cc7c_f00000000_track00001.png,a person is standing on a train platform.,1
+908,30.266667,DSCN9168_8c58cc7c_f00000170_track00002.png,a person is walking down a building.,1
+909,30.300000,DSCN9168_8c58cc7c_f00000190_track00003.png,a person is seen in this video.,1
+910,30.333333,DSCN9168_8c58cc7c_f00000270_track00004.png,a person is standing on a platform with a skateboard.,0
+911,30.366667,DSCN9168_8c58cc7c_f00000400_track00005.png,a person is seen in this video.,1
+912,30.400000,DSCN9168_8c58cc7c_f00000410_track00006.png,a person is seen in this video.,0
+913,30.433333,DSCN9170_3883179d_f00000260_track00001.png,a person is standing on a platform with a tree in the background.,0
+914,30.466667,DSCN9170_3883179d_f00001120_track00002.png,a person is standing in front of a tree.,0
+915,30.500000,DSCN9170_3883179d_f00001130_track00003.png,a person is standing on a ladder in the air.,0
+916,30.533333,DSCN9180_42558998_f00000100_track00001.png,a person is standing in front of a window.,0
+917,30.566667,DSCN9180_42558998_f00000530_track00002.png,a person standing in front of a window.,0
+918,30.600000,DSCN9182_301b2070_f00000750_track00002.png,a person is seen in the air as they climb up a building.,0
+919,30.633333,DSCN9190_62fdecd6_f00001210_track00002.png,a person is seen in the middle of a building.,0
+920,30.666667,DSCN9191_2cc9c68f_f00000930_track00002.png,a person is walking down the street in a park.,0
+921,30.700000,DSCN9191_2cc9c68f_f00005670_track00007.png,a person is standing on a ramp.,0
+922,30.733333,DSCN9192_9e7c9ddb_f00000780_track00001.png,a person is seen walking down the street.,0
+923,30.766667,DSCN9204_7c9c3ae3_f00001790_track00001.png,a person is standing on the sidewalk near a building.,0
+924,30.800000,DSCN9214_a6fd3bb3_f00000620_track00001.png,a person is standing on a platform in the middle of a building.,0
+925,30.833333,DSCN9228_e4b8d0e2_f00000060_track00001.png,a person in a suit is standing on a balcony.,1
+926,30.866667,DSCN9228_e4b8d0e2_f00000060_track00002.png,a person standing on a balcony with a backpack.,1
+927,30.900000,DSCN9228_e4b8d0e2_f00000070_track00003.png,a person is standing in front of a train.,1
+928,30.933333,DSCN9228_e4b8d0e2_f00000070_track00004.png,a person is walking down the street with a bag.,1
+929,30.966667,DSCN9228_e4b8d0e2_f00000070_track00005.png,a person is standing on a balcony with a dog.,1
+930,31.000000,DSCN9228_e4b8d0e2_f00000080_track00006.png,a person is walking down the street with a dog.,1
+931,31.033333,DSCN9228_e4b8d0e2_f00000090_track00007.png,a person is standing on a metal railing.,1
+932,31.066667,DSCN9228_e4b8d0e2_f00000400_track00010.png,a person is walking in an office.,1
+933,31.100000,DSCN9229_f52b6671_f00000090_track00001.png,a person is riding a motorcycle through the woods.,0
+934,31.133333,DSCN9245_f4f10448_f00000180_track00001.png,a person is standing in front of a poster.,1
+935,31.166667,DSCN9246_68a32a8b_f00001730_track00001.png,a person is seen in the middle of a building.,0
+936,31.200000,DSCN9246_68a32a8b_f00002240_track00003.png,a person is seen in the middle of a building.,0
+937,31.233333,DSCN9246_68a32a8b_f00003060_track00005.png,a person is walking down a ladder.,1
+938,31.266667,DSCN9270_8d0609a5_f00000170_track00001.png,a person in a white suit and tie is standing next to a sign.,0
+939,31.300000,DSCN9277_acd6e0ab_f00000340_track00003.png,a person is sitting in a chair with a painting on the wall.,1
+940,31.333333,DSCN9277_acd6e0ab_f00000580_track00006.png,a person is holding a fire exor.,0
+941,31.366667,DSCN9278_cf40a494_f00000250_track00001.png,a person is standing on a ladder in the middle of a building.,0
+942,31.400000,DSCN9297_205985fa_f00000090_track00001.png,a person is standing on a ledge in the middle of a building.,0
+943,31.433333,DSCN9297_205985fa_f00002560_track00003.png,a person is standing in front of a building.,0
+944,31.466667,DSCN9297_205985fa_f00002780_track00006.png,a person is standing on a pole near a tree.,0
+945,31.500000,DSCN9303_beb7bc43_f00000200_track00002.png,a person is walking on a train track.,0
+946,31.533333,DSCN9303_beb7bc43_f00000490_track00003.png,a person is standing on a train track.,0
+947,31.566667,DSCN9303_beb7bc43_f00002220_track00006.png,a person is standing on a pole.,0
+948,31.600000,DSCN9303_beb7bc43_f00002800_track00007.png,a person is standing on a wooden platform.,0
+949,31.633333,DSCN9305_b4eebd2c_f00000150_track00002.png,a person is standing in front of a light.,0
+950,31.666667,DSCN9310_a1f204b8_f00000010_track00001.png,a person is standing on the train tracks.,0
+951,31.700000,DSCN9310_a1f204b8_f00000560_track00002.png,a person is seen walking down a metal railing.,0
+952,31.733333,DSCN9310_a1f204b8_f00001110_track00004.png,a person in a suit is standing on the sidewalk.,1
+953,31.766667,DSCN9310_a1f204b8_f00001260_track00005.png,a person in a white shirt and blue pants is standing on a sidewalk.,1
+954,31.800000,DSCN9310_a1f204b8_f00001610_track00006.png,a person standing on a sidewalk with a cell.,1
+955,31.833333,DSCN9310_a1f204b8_f00002440_track00008.png,a person standing in front of a store.,1
+956,31.866667,DSCN9310_a1f204b8_f00002540_track00009.png,a person standing on a sidewalk with a cell.,1
+957,31.900000,DSCN9310_a1f204b8_f00002710_track00010.png,a person standing in front of a building.,1
+958,31.933333,DSCN9320_40f58f5a_f00000000_track00001.png,a person is standing on a platform with a suitcase.,1
+959,31.966667,DSCN9320_40f58f5a_f00000160_track00002.png,a person is standing on a train platform.,1
+960,32.000000,DSCN9320_40f58f5a_f00000250_track00003.png,a person is standing on a train platform.,1
+961,32.033333,DSCN9320_40f58f5a_f00000310_track00004.png,a person is standing on a dock.,1
+962,32.066667,DSCN9320_40f58f5a_f00000410_track00005.png,a person is seen on the screen as he walks down the street.,1
+963,32.100000,DSCN9321_a918e11e_f00000060_track00001.png,a person is walking down a metal railing.,1
+964,32.133333,DSCN9321_a918e11e_f00000150_track00002.png,a person is walking on a bridge.,0
+965,32.166667,DSCN9321_a918e11e_f00000250_track00003.png,a person is standing in a subway station.,0
+966,32.200000,DSCN9360_15698ae9_f00000040_track00001.png,a person is standing in a room with a guitar.,1
+967,32.233333,DSCN9362_412b378b_f00000280_track00001.png,a person is walking on a train track.,0
+968,32.266667,DSCN9375_1164eee2_f00000180_track00001.png,a person is walking on the platform.,1
+969,32.300000,DSCN9375_1164eee2_f00000180_track00002.png,a person is walking down the street in a white shirt.,0
+970,32.333333,DSCN9375_1164eee2_f00000370_track00003.png,a person is standing on a train platform.,1
+971,32.366667,DSCN9375_1164eee2_f00000470_track00004.png,a person is walking down the street in a red shirt.,0
+972,32.400000,DSCN9394_8dc2b1fb_f00000120_track00001.png,a person is seen on the bus.,0
+973,32.433333,DSCN9406_5baefe34_f00000460_track00001.png,a person is walking down the sidewalk in a city.,0
+974,32.466667,DSCN9417_9ce9ad90_f00000000_track00001.png,a person is walking down the stairs.,1
+975,32.500000,DSCN9417_9ce9ad90_f00000230_track00002.png,a person is seen in the middle of a subway station.,1
+976,32.533333,DSCN9417_9ce9ad90_f00000230_track00003.png,a person is seen in the middle of the subway.,1
+977,32.566667,DSCN9418_91b64bfd_f00000410_track00001.png,a person is seen in this video.,1
+978,32.600000,DSCN9418_91b64bfd_f00000410_track00002.png,a person is seen in the middle of a crowd.,1
+979,32.633333,DSCN9418_91b64bfd_f00000440_track00003.png,a person is standing in front of a building.,1
+980,32.666667,DSCN9418_91b64bfd_f00000560_track00004.png,a person is standing in front of a building.,1
+981,32.700000,DSCN9418_91b64bfd_f00000680_track00005.png,a person is standing in front of a building.,1
+982,32.733333,DSCN9418_91b64bfd_f00000840_track00006.png,a person is standing in front of a door.,1
+983,32.766667,DSCN9418_91b64bfd_f00000840_track00007.png,a person is standing in front of a building.,1
+984,32.800000,DSCN9418_91b64bfd_f00001030_track00009.png,a person is seen in the middle of a crowd.,1
+985,32.833333,DSCN9418_91b64bfd_f00001060_track00011.png,a person is standing in front of a crowd.,1
+986,32.866667,DSCN9418_91b64bfd_f00001070_track00012.png,a person is standing in front of a building.,1
+987,32.900000,DSCN9418_91b64bfd_f00001070_track00013.png,a person is standing in front of a building.,1
